@@ -216,9 +216,10 @@ if not cohorts:
 
 cohort_labels = sorted(cohorts.keys(), key=fall_year, reverse=True)
 
+# 60+ units, any award and graduated were dropped from the Overall cards: the
+# completion section at the top of the page already shows them.
 OVERALL_METRIC_ORDER = ["english_attempted", "math_attempted", "cte_units_attempted",
-                        "english_completed", "math_completed", "cte_units_completed",
-                        "units_60_plus", "any_award", "graduated"]
+                        "english_completed", "math_completed", "cte_units_completed"]
 AY_METRIC_ORDER = ["csep_dpp", "units_attempted", "units_completed", "persistence_fs", "persistence_ff", "persistence_s2", "persistence_f3"]
 
 
@@ -414,28 +415,6 @@ for idx, key in enumerate(OVERALL_METRIC_ORDER):
         metric_card(m["label"], m["note"], m["value"], m["target"],
                     suppressed=m.get("suppressed", False))
         st.write("")
-
-# Breakdown tables are institution-wide only. A single LCP broken down by
-# LCP is meaningless, so the section hides itself when a scope is selected
-# (segment nodes carry no "breakdowns" key).
-breakdowns = data.get("breakdowns", {})
-if breakdowns:
-    st.divider()
-    st.subheader("Breakdown")
-    dim = st.selectbox("Break down by", list(breakdowns.keys()))
-    rows = breakdowns[dim]
-    if rows:
-        df_rows = pd.DataFrame(rows)
-        # Show full LCP names in the breakdown table too.
-        if "LCP_current" in df_rows.columns:
-            df_rows["LCP_current"] = df_rows["LCP_current"].map(
-                lambda v: lcp_label(v) if isinstance(v, str) else v)
-        st.dataframe(df_rows, width="stretch", hide_index=True)
-    else:
-        st.info("No data for this breakdown.")
-elif scope != ALL_LCPS:
-    st.divider()
-    st.caption("Breakdown tables are institution-wide — switch back to All LCPs to see them.")
 
 st.write("")
 st.caption(
