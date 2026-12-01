@@ -143,11 +143,12 @@ def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: st
     n, k = b.get("n"), b.get("completed")
     rate = _pct(k, n)
     who = f"{goal_cohort} cohort"          # the banner already names the LCP
+    # Row 1: completion to date, then how the completers got there. The three
+    # groups don't overlap (a student with a degree is counted only under degrees),
+    # so they add up to the completion tile.
     c1, c2, c3, c4 = st.columns(4)
     if rate is None:
         c1.markdown(_tile("5-year completion to date", WITHHELD[0], WITHHELD[1], GRAY), unsafe_allow_html=True)
-        c2.markdown(_tile(f"More completers needed for {goal:.0f}%", WITHHELD[0], WITHHELD[1], GRAY),
-                    unsafe_allow_html=True)
     else:
         c1.markdown(_tile("5-year completion to date", f"{rate:.1%}", f"{k:,} of {n:,} · {who}",
                           RED if rate * 100 < base else NAVY,
@@ -155,13 +156,37 @@ def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: st
                           f"GE pattern certification, or completed 60+ degree-applicable units. It keeps rising until "
                           f"spring {gy}."),
                     unsafe_allow_html=True)
-        c2.markdown(_tile(f"More completers needed for {goal:.0f}%", f"{needed(b, goal):,}", f"by spring {gy}"),
+    for col, key, label, tip in [
+        (c2, ("certificate", "ge_certificate"), "Earned a certificate (no degree)",
+         "Earned a certificate or a GE pattern certification (CSU GE, IGETC or Cal-GETC) but no degree so far. "
+         "Students with a degree are counted under degrees."),
+        (c3, "degree", "Earned a degree",
+         "Earned an associate degree so far, with or without a certificate."),
+        (c4, "units_60", "60+ units (no award yet)",
+         "Completed 60 or more degree-applicable units but has not yet earned a degree, certificate or "
+         "GE pattern certification."),
+    ]:
+        keys = key if isinstance(key, tuple) else (key,)
+        vals = [b.get(k_) for k_ in keys if k_ in b]   # older snapshots have no ge_certificate
+        v = None if not vals or any(x is None for x in vals) else sum(vals)
+        if v is None or not n:
+            col.markdown(_tile(label, WITHHELD[0], WITHHELD[1], GRAY), unsafe_allow_html=True)
+        else:
+            col.markdown(_tile(label, f"{v / n:.1%}", f"{v:,} of {n:,} · {who}", NAVY, tip),
+                         unsafe_allow_html=True)
+    # Row 2: what it takes to reach the goal, and the students still on the way.
+    d1, d2, d3 = st.columns(3)
+    if rate is None:
+        d1.markdown(_tile(f"More completers needed for {goal:.0f}%", WITHHELD[0], WITHHELD[1], GRAY),
+                    unsafe_allow_html=True)
+    else:
+        d1.markdown(_tile(f"More completers needed for {goal:.0f}%", f"{needed(b, goal):,}", f"by spring {gy}"),
                     unsafe_allow_html=True)
     for col, key, label, tip in [
-        (c3, "active_this_year", "Active this year",
+        (d2, "active_this_year", "Active this year",
          "Attempted degree-applicable units this academic year (summer and fall onward). The student-level file has "
          "no current-term enrollment flag, so this counts students with new units attempted this year."),
-        (c4, "units_45", "Completed 45+ units",
+        (d3, "units_45", "Completed 45+ units",
          "Completed 45 or more degree-applicable units so far, including those who have completed."),
     ]:
         v = b.get(key)
