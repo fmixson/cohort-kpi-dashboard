@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:49:17",
+  "generated_at": "2026-12-03T08:57:36",
   "data_as_of": "2026-11-30",
   "source": "student_data_tool (de-identified student-level extract)",
   "cohorts": {
@@ -776,9 +776,9 @@
             },
             "completion": {
               "n": 515,
-              "completed": 88,
+              "completed": 87,
               "degree": 6,
-              "certificate": 73,
+              "certificate": 72,
               "ge_certificate": 1,
               "units_60": 8,
               "active_this_year": 232,
@@ -1785,10 +1785,10 @@
             "completion": {
               "n": 558,
               "completed": 146,
-              "degree": 105,
+              "degree": 104,
               "certificate": 3,
               "ge_certificate": 6,
-              "units_60": 32,
+              "units_60": 33,
               "active_this_year": 280,
               "units_45": 217
             }
@@ -2204,11 +2204,11 @@
       },
       "completion": {
         "n": 3634,
-        "completed": 804,
-        "degree": 328,
-        "certificate": 242,
+        "completed": 803,
+        "degree": 327,
+        "certificate": 241,
         "ge_certificate": 37,
-        "units_60": 197,
+        "units_60": 198,
         "active_this_year": 1625,
         "units_45": 1022
       }
@@ -3532,10 +3532,10 @@
             "completion": {
               "n": 744,
               "completed": 8,
-              "degree": 2,
+              "degree": 1,
               "certificate": 3,
-              "ge_certificate": 1,
-              "units_60": 2,
+              "ge_certificate": 0,
+              "units_60": 4,
               "active_this_year": 514,
               "units_45": 32
             }
@@ -3698,11 +3698,11 @@
             },
             "completion": {
               "n": 554,
-              "completed": 8,
-              "degree": 3,
-              "certificate": 3,
+              "completed": 7,
+              "degree": 2,
+              "certificate": 2,
               "ge_certificate": 1,
-              "units_60": 1,
+              "units_60": 2,
               "active_this_year": 435,
               "units_45": 40
             }
@@ -3865,9 +3865,9 @@
             },
             "completion": {
               "n": 602,
-              "completed": 10,
-              "degree": 1,
-              "certificate": 3,
+              "completed": 8,
+              "degree": 0,
+              "certificate": 2,
               "ge_certificate": 1,
               "units_60": 5,
               "active_this_year": 435,
@@ -3878,11 +3878,11 @@
       },
       "completion": {
         "n": 3824,
-        "completed": 111,
-        "degree": 8,
-        "certificate": 88,
-        "ge_certificate": 4,
-        "units_60": 11,
+        "completed": 108,
+        "degree": 5,
+        "certificate": 86,
+        "ge_certificate": 3,
+        "units_60": 14,
         "active_this_year": 2557,
         "units_45": 180
       }
@@ -4547,9 +4547,9 @@
             },
             "completion": {
               "n": 729,
-              "completed": 2,
+              "completed": 0,
               "degree": 0,
-              "certificate": 2,
+              "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 729,
@@ -4931,11 +4931,11 @@
             },
             "completion": {
               "n": 857,
-              "completed": 2,
-              "degree": 1,
+              "completed": 0,
+              "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
-              "units_60": 1,
+              "units_60": 0,
               "active_this_year": 857,
               "units_45": 3
             }
@@ -5181,9 +5181,9 @@
             },
             "completion": {
               "n": 675,
-              "completed": 1,
+              "completed": 0,
               "degree": 0,
-              "certificate": 1,
+              "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 675,
@@ -5322,11 +5322,11 @@
       },
       "completion": {
         "n": 3777,
-        "completed": 5,
-        "degree": 1,
-        "certificate": 3,
+        "completed": 0,
+        "degree": 0,
+        "certificate": 0,
         "ge_certificate": 0,
-        "units_60": 1,
+        "units_60": 0,
         "active_this_year": 3775,
         "units_45": 5
       }
@@ -5692,7 +5692,8 @@
         "n": 1,
         "rule": "PRIMARY"
       }
-    ]
+    ],
+    "transfer_cells_suppressed": 1
   },
   "completion_goal": {
     "baseline_pct": 29.0,
@@ -5700,10 +5701,129 @@
     "goal_cohort": "Fall 2024",
     "goal_year": 2029,
     "as_of": "2026-11-30",
-    "definition": "Completed = earned a degree, a certificate or a GE pattern certification (CSU GE, IGETC or Cal-GETC), or completed 60+ degree-applicable units, as of the data date. Every first-time student in the cohort is counted, including students who have stopped attending.",
+    "definition": "Completed = earned a degree, a certificate or a GE pattern certification (CSU GE, IGETC or Cal-GETC), or completed 60+ degree-applicable units, as of the data date, counting only what was earned after the cohort's first term (awards or units earned earlier, e.g. through dual enrollment in high school, don't count). Every first-time student in the cohort is counted, including students who have stopped attending.",
     "units_source": {
       "units_60": "CompletedUnits_DA60_current",
       "units_45": "CompletedUnits_DA45_current"
-    }
+    },
+    "timing": "after the first term (time_grad / time_c60_daunits)"
+  },
+  "transfers": {
+    "source": "National Student Clearinghouse (NSC) files",
+    "built": "2026-12-02",
+    "search_term_inferred": "Fall 2026",
+    "definition": "Transferred = enrolled at a four-year college (any state, public or private) on or after the cohort's first fall term, as found by the National Student Clearinghouse. Cumulative to the NSC search, so newer cohorts have had less time. Every first-time student in the cohort is counted. Transfer is reported separately: it is not part of the Students First Framework completion rate.",
+    "cohorts": [
+      {
+        "cohort": "Fall 2020",
+        "students": 3488,
+        "found_in_nsc": 3427,
+        "transferred": 809,
+        "sectors": {
+          "UC": 91,
+          "CSU": 511,
+          "CA private": 74,
+          "Out of state": 133
+        },
+        "within_years": {
+          "2": 58,
+          "3": 287,
+          "4": 533,
+          "5": 666,
+          "6": 762
+        },
+        "bachelors": 435,
+        "other_2yr": 856,
+        "years_observed": 6
+      },
+      {
+        "cohort": "Fall 2021",
+        "students": 3249,
+        "found_in_nsc": 3211,
+        "transferred": 612,
+        "sectors": {
+          "UC": 66,
+          "CSU": 413,
+          "CA private": 48,
+          "Out of state": 85
+        },
+        "within_years": {
+          "2": 43,
+          "3": 222,
+          "4": 434,
+          "5": 565,
+          "6": null
+        },
+        "bachelors": 241,
+        "other_2yr": 713,
+        "years_observed": 5
+      },
+      {
+        "cohort": "Fall 2022",
+        "students": 3856,
+        "found_in_nsc": 3758,
+        "transferred": 609,
+        "sectors": {
+          "UC": 71,
+          "CSU": 419,
+          "CA private": 38,
+          "Out of state": 81
+        },
+        "within_years": {
+          "2": 47,
+          "3": 260,
+          "4": 522,
+          "5": null,
+          "6": null
+        },
+        "bachelors": 104,
+        "other_2yr": 738,
+        "years_observed": 4
+      },
+      {
+        "cohort": "Fall 2023",
+        "students": 3658,
+        "found_in_nsc": 3620,
+        "transferred": 532,
+        "sectors": {
+          "UC": 77,
+          "CSU": 330,
+          "CA private": 54,
+          "Out of state": 71
+        },
+        "within_years": {
+          "2": 64,
+          "3": 335,
+          "4": null,
+          "5": null,
+          "6": null
+        },
+        "bachelors": null,
+        "other_2yr": 594,
+        "years_observed": 3
+      },
+      {
+        "cohort": "Fall 2024",
+        "students": 3634,
+        "found_in_nsc": 3551,
+        "transferred": 307,
+        "sectors": {
+          "UC": 49,
+          "CSU": 171,
+          "CA private": 35,
+          "Out of state": 52
+        },
+        "within_years": {
+          "2": 67,
+          "3": null,
+          "4": null,
+          "5": null,
+          "6": null
+        },
+        "bachelors": 11,
+        "other_2yr": 400,
+        "years_observed": 2
+      }
+    ]
   }
 }
