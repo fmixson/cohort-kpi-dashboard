@@ -122,27 +122,13 @@ def _goal_bar(value: float, baseline: float, goal: float, label: str, college: f
 
 
 # ---------------------------------------------------------------- sections
-def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: str | None = None,
-                 banner: bool = True) -> bool:
-    """Four tiles and the goal bar for the goal cohort (Fall 2024). Returns False
-    (and draws nothing) when the snapshot carries no completion figures."""
-    cfg = settings(snapshot)
-    if not has_completion(snapshot):
-        return False
-    goal_cohort, goal, base = cfg["goal_cohort"], cfg["goal_pct"], cfg["baseline_pct"]
-    gy, fall = cfg.get("goal_year"), _fall(cfg["goal_cohort"])
-    b = block(snapshot, goal_cohort, scope)
-    where = "" if scope is None else f" · {html.escape(scope_name or scope)}"
-    if banner:
-        st.markdown(_banner("Students First Framework: five-year completion",
-                            f"Cerritos College · Goal: {goal:.0f}% of students complete within five years by "
-                            f"spring {gy}{where}"), unsafe_allow_html=True)
-    if not b:
-        st.info(f"No {goal_cohort} completion figures for {scope_name or scope} in this data.")
-        return True
+def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> float | None:
+    """The two rows of cards (completion and how, then goal gap and pipeline) for one
+    cohort's completion block. Returns the completion rate (None if withheld)."""
+    fall = _fall(cohort)
+    gy = fall + 5
     n, k = b.get("n"), b.get("completed")
     rate = _pct(k, n)
-    who = f"{goal_cohort} cohort"          # the banner already names the LCP
     # Row 1: completion to date, then how the completers got there. The three
     # groups don't overlap (a student with a degree is counted only under degrees),
     # so they add up to the completion tile.
@@ -194,6 +180,29 @@ def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: st
             col.markdown(_tile(label, WITHHELD[0], WITHHELD[1], GRAY), unsafe_allow_html=True)
         else:
             col.markdown(_tile(label, f"{v:,}", f"{v / n:.0%} of the {who}", NAVY, tip), unsafe_allow_html=True)
+    return rate
+
+
+def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: str | None = None,
+                 banner: bool = True) -> bool:
+    """Four tiles and the goal bar for the goal cohort (Fall 2024). Returns False
+    (and draws nothing) when the snapshot carries no completion figures."""
+    cfg = settings(snapshot)
+    if not has_completion(snapshot):
+        return False
+    goal_cohort, goal, base = cfg["goal_cohort"], cfg["goal_pct"], cfg["baseline_pct"]
+    gy, fall = cfg.get("goal_year"), _fall(cfg["goal_cohort"])
+    b = block(snapshot, goal_cohort, scope)
+    where = "" if scope is None else f" · {html.escape(scope_name or scope)}"
+    if banner:
+        st.markdown(_banner("Students First Framework: five-year completion",
+                            f"Cerritos College · Goal: {goal:.0f}% of students complete within five years by "
+                            f"spring {gy}{where}"), unsafe_allow_html=True)
+    if not b:
+        st.info(f"No {goal_cohort} completion figures for {scope_name or scope} in this data.")
+        return True
+    n, k = b.get("n"), b.get("completed")
+    rate = _card_rows(b, goal_cohort, goal, base, f"{goal_cohort} cohort")   # the banner already names the LCP
     if rate is not None:
         college = None
         if scope is not None:
@@ -203,6 +212,27 @@ def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: st
         st.caption(f"The {base:.0f}% baseline and {goal:.0f}% goal are five-year rates. The {goal_cohort} cohort's "
                    f"five-year rate is in progress: it counts every completer so far and will keep rising until "
                    f"spring {gy}." + (" ▲ College marks the whole college." if college is not None else ""))
+    return True
+
+
+def cohort_cards(snapshot: dict | None, cohort: str, scope: str | None = None,
+                 scope_name: str | None = None) -> bool:
+    """The same two rows of cards as the top of the page, for any cohort, whole college
+    (scope=None) or one LCP. Used in the Cohort Journey (follows the cohort and LCP
+    pickers). Per-LCP counts are already suppressed; a withheld count shows 'Withheld'."""
+    cfg = settings(snapshot)
+    if not has_completion(snapshot):
+        return False
+    b = block(snapshot, cohort, scope)
+    where = "" if scope is None else f" in {html.escape(scope_name or scope)}"
+    if not b or not b.get("n"):
+        st.info(f"No completion figures for the {cohort} cohort{where} in this data.")
+        return True
+    _card_rows(b, cohort, cfg["goal_pct"], cfg["baseline_pct"], f"{cohort} cohort")
+    as_of = _as_of(snapshot)
+    st.caption(f"{html.escape(cohort)} cohort{where} · as of {as_of:%B} {as_of.day}, {as_of.year}. "
+               f"Five-year mark: spring {_fall(cohort) + 5}. Counts only what was earned after the cohort's "
+               "first term.")
     return True
 
 

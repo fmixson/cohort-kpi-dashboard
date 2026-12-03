@@ -39,6 +39,12 @@ try:
 except ImportError:
     completion_view = None
 
+# Transfer to four-year colleges by cohort (NSC counts). A missing file only hides the section.
+try:
+    import transfer_view
+except ImportError:
+    transfer_view = None
+
 ALL_LCPS = "All LCPs"
 
 
@@ -201,7 +207,7 @@ if use_sample:
 _dc = snapshot.get("disclosure_control") or {}
 if _dc:
     _n = (_dc.get("segment_cells_suppressed", 0) + _dc.get("cells_suppressed", 0)
-          + _dc.get("completion_cells_suppressed", 0))
+          + _dc.get("completion_cells_suppressed", 0) + _dc.get("transfer_cells_suppressed", 0))
     if _n:
         st.sidebar.caption(
             f"Disclosure control: {_n} figure(s) withheld where fewer than "
@@ -316,6 +322,10 @@ st.markdown(
 )
 st.caption("Green = at/above its annual goal · Red = below goal · Navy = no goal defined for that metric · Gray = no data.")
 
+if transfer_view is not None and (snapshot or {}).get("transfers"):
+    st.divider()
+    transfer_view.section(snapshot)
+
 st.divider()
 st.subheader("Cohort Journey")
 _default_cohort = "Fall 2024" if "Fall 2024" in cohort_labels else cohort_labels[0]
@@ -371,12 +381,12 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# "X of the N students who started in Fall YYYY have completed so far" --
-# follows the cohort and LCP chosen above.
+# The same two rows of completion cards as the top of the page, for the cohort
+# and LCP chosen above (replaces the "X of N have completed so far" panel).
 if completion_view is not None:
-    completion_view.cohort_completed(snapshot, cohort_label,
-                                     None if scope == ALL_LCPS else scope,
-                                     None if scope == ALL_LCPS else lcp_label(scope))
+    completion_view.cohort_cards(snapshot, cohort_label,
+                                 None if scope == ALL_LCPS else scope,
+                                 None if scope == ALL_LCPS else lcp_label(scope))
 
 # Approved takeaways and actions for whatever is currently selected --
 # institution when the scope is All LCPs, that pathway's own when one is chosen.
