@@ -250,14 +250,15 @@ st.caption(
 
 # This table's row order follows the same general principle as the rest
 # of the dashboard: CSEP first, then each Attempted metric immediately
-# followed by its own Completed metric, then the as-of-now totals last.
+# followed by its own Completed metric. The as-of-now totals (60+ units,
+# any award, graduated) were removed 12/3/2026 at F. Mixson's request: the
+# completion cards above already cover them.
 # CSEP is a by-year metric (not an "overall" one), so for this table we
 # pull each cohort's most recent available year -- i.e. its current
 # standing -- rather than a single fixed year.
 OVERVIEW_ROW_ORDER = ["csep_dpp", "english_attempted", "english_completed",
                       "math_attempted", "math_completed",
-                      "cte_units_attempted", "cte_units_completed",
-                      "units_60_plus", "any_award", "graduated"]
+                      "cte_units_attempted", "cte_units_completed"]
 BY_YEAR_OVERVIEW_KEYS = {"csep_dpp"}
 
 
