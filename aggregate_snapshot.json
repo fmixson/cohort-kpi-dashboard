@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:57:36",
+  "generated_at": "2026-12-04T11:43:43",
   "data_as_of": "2026-11-30",
   "source": "student_data_tool (de-identified student-level extract)",
   "cohorts": {
@@ -579,11 +579,15 @@
               "n": 374,
               "completed": 77,
               "degree": 33,
-              "certificate": 10,
-              "ge_certificate": 7,
+              "certificate": null,
+              "ge_certificate": "<10",
               "units_60": 27,
               "active_this_year": 195,
-              "units_45": 109
+              "units_45": 109,
+              "certificate_any": 17,
+              "withheld": [
+                "certificate"
+              ]
             }
           },
           "ATST": {
@@ -777,12 +781,16 @@
             "completion": {
               "n": 515,
               "completed": 87,
-              "degree": 6,
-              "certificate": 72,
-              "ge_certificate": 1,
-              "units_60": 8,
+              "degree": "<10",
+              "certificate": null,
+              "ge_certificate": "<10",
+              "units_60": "<10",
               "active_this_year": 232,
-              "units_45": 86
+              "units_45": 86,
+              "certificate_any": 73,
+              "withheld": [
+                "certificate"
+              ]
             }
           },
           "BAL": {
@@ -977,11 +985,15 @@
               "n": 762,
               "completed": 203,
               "degree": 55,
-              "certificate": 105,
-              "ge_certificate": 4,
+              "certificate": null,
+              "ge_certificate": "<10",
               "units_60": 39,
               "active_this_year": 279,
-              "units_45": 189
+              "units_45": 189,
+              "certificate_any": 109,
+              "withheld": [
+                "certificate"
+              ]
             }
           },
           "ED": {
@@ -1181,6 +1193,7 @@
               "units_60": null,
               "active_this_year": null,
               "units_45": null,
+              "certificate_any": null,
               "withheld": [
                 "completed",
                 "degree",
@@ -1188,7 +1201,8 @@
                 "ge_certificate",
                 "units_60",
                 "active_this_year",
-                "units_45"
+                "units_45",
+                "certificate_any"
               ]
             }
           },
@@ -1387,10 +1401,14 @@
               "completed": 41,
               "degree": 21,
               "certificate": 16,
-              "ge_certificate": 1,
-              "units_60": 3,
+              "ge_certificate": "<10",
+              "units_60": "<10",
               "active_this_year": 68,
-              "units_45": 43
+              "units_45": 43,
+              "certificate_any": null,
+              "withheld": [
+                "certificate_any"
+              ]
             }
           },
           "HSW": {
@@ -1585,11 +1603,15 @@
               "n": 638,
               "completed": 115,
               "degree": 67,
-              "certificate": 23,
-              "ge_certificate": 4,
+              "certificate": null,
+              "ge_certificate": "<10",
               "units_60": 21,
               "active_this_year": 258,
-              "units_45": 173
+              "units_45": 173,
+              "certificate_any": 27,
+              "withheld": [
+                "certificate"
+              ]
             }
           },
           "SBS": {
@@ -1786,11 +1808,15 @@
               "n": 558,
               "completed": 146,
               "degree": 104,
-              "certificate": 3,
-              "ge_certificate": 6,
-              "units_60": 33,
+              "certificate": "<10",
+              "ge_certificate": "<10",
+              "units_60": null,
               "active_this_year": 280,
-              "units_45": 217
+              "units_45": 217,
+              "certificate_any": "<10",
+              "withheld": [
+                "units_60"
+              ]
             }
           },
           "SEM": {
@@ -1987,11 +2013,15 @@
               "n": 558,
               "completed": 125,
               "degree": 38,
-              "certificate": 6,
-              "ge_certificate": 14,
+              "certificate": "<10",
+              "ge_certificate": null,
               "units_60": 67,
               "active_this_year": 299,
-              "units_45": 202
+              "units_45": 202,
+              "certificate_any": 20,
+              "withheld": [
+                "ge_certificate"
+              ]
             }
           },
           "(unknown)": {
@@ -2197,6 +2227,7 @@
               "units_60": null,
               "active_this_year": null,
               "units_45": null,
+              "certificate_any": null,
               "suppressed": true
             }
           }
@@ -2210,7 +2241,8 @@
         "ge_certificate": 37,
         "units_60": 198,
         "active_this_year": 1625,
-        "units_45": 1022
+        "units_45": 1022,
+        "certificate_any": 278
       }
     },
     "Fall 2025": {
@@ -2705,13 +2737,14 @@
             },
             "completion": {
               "n": 329,
-              "completed": 2,
+              "completed": "<10",
               "degree": 0,
-              "certificate": 2,
+              "certificate": "<10",
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 231,
-              "units_45": 15
+              "units_45": 15,
+              "certificate_any": "<10"
             }
           },
           "ATST": {
@@ -2876,7 +2909,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 319,
-              "units_45": 9
+              "units_45": "<10",
+              "certificate_any": 26
             }
           },
           "BAL": {
@@ -3036,12 +3070,16 @@
             "completion": {
               "n": 805,
               "completed": 41,
-              "degree": 1,
-              "certificate": 36,
-              "ge_certificate": 1,
-              "units_60": 3,
+              "degree": "<10",
+              "certificate": null,
+              "ge_certificate": "<10",
+              "units_60": "<10",
               "active_this_year": 481,
-              "units_45": 28
+              "units_45": 28,
+              "certificate_any": 37,
+              "withheld": [
+                "certificate"
+              ]
             }
           },
           "ED": {
@@ -3201,12 +3239,13 @@
             "completion": {
               "n": 52,
               "completed": 10,
-              "degree": 1,
-              "certificate": 9,
+              "degree": "<10",
+              "certificate": "<10",
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 18,
-              "units_45": 2
+              "units_45": "<10",
+              "certificate_any": "<10"
             }
           },
           "EHS": {
@@ -3366,13 +3405,14 @@
             },
             "completion": {
               "n": 156,
-              "completed": 6,
+              "completed": "<10",
               "degree": 0,
-              "certificate": 6,
+              "certificate": "<10",
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 124,
-              "units_45": 3
+              "units_45": "<10",
+              "certificate_any": "<10"
             }
           },
           "HSW": {
@@ -3531,13 +3571,14 @@
             },
             "completion": {
               "n": 744,
-              "completed": 8,
-              "degree": 1,
-              "certificate": 3,
+              "completed": "<10",
+              "degree": "<10",
+              "certificate": "<10",
               "ge_certificate": 0,
-              "units_60": 4,
+              "units_60": "<10",
               "active_this_year": 514,
-              "units_45": 32
+              "units_45": 32,
+              "certificate_any": "<10"
             }
           },
           "SBS": {
@@ -3698,13 +3739,14 @@
             },
             "completion": {
               "n": 554,
-              "completed": 7,
-              "degree": 2,
-              "certificate": 2,
-              "ge_certificate": 1,
-              "units_60": 2,
+              "completed": "<10",
+              "degree": "<10",
+              "certificate": "<10",
+              "ge_certificate": "<10",
+              "units_60": "<10",
               "active_this_year": 435,
-              "units_45": 40
+              "units_45": 40,
+              "certificate_any": "<10"
             }
           },
           "SEM": {
@@ -3865,13 +3907,14 @@
             },
             "completion": {
               "n": 602,
-              "completed": 8,
+              "completed": "<10",
               "degree": 0,
-              "certificate": 2,
-              "ge_certificate": 1,
-              "units_60": 5,
+              "certificate": "<10",
+              "ge_certificate": "<10",
+              "units_60": "<10",
               "active_this_year": 435,
-              "units_45": 51
+              "units_45": 51,
+              "certificate_any": "<10"
             }
           }
         }
@@ -3879,12 +3922,17 @@
       "completion": {
         "n": 3824,
         "completed": 108,
-        "degree": 5,
-        "certificate": 86,
-        "ge_certificate": 3,
-        "units_60": 14,
+        "degree": "<10",
+        "certificate": null,
+        "ge_certificate": "<10",
+        "units_60": null,
         "active_this_year": 2557,
-        "units_45": 180
+        "units_45": 180,
+        "certificate_any": 89,
+        "withheld": [
+          "units_60",
+          "certificate"
+        ]
       }
     },
     "Fall 2026": {
@@ -4307,7 +4355,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 336,
-              "units_45": 0
+              "units_45": 0,
+              "certificate_any": 0
             }
           },
           "ATST": {
@@ -4430,7 +4479,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 530,
-              "units_45": 0
+              "units_45": 0,
+              "certificate_any": 0
             }
           },
           "BAL": {
@@ -4553,7 +4603,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 729,
-              "units_45": 0
+              "units_45": 0,
+              "certificate_any": 0
             }
           },
           "ED": {
@@ -4680,6 +4731,7 @@
               "units_60": null,
               "active_this_year": null,
               "units_45": null,
+              "certificate_any": null,
               "withheld": [
                 "completed",
                 "degree",
@@ -4687,7 +4739,8 @@
                 "ge_certificate",
                 "units_60",
                 "active_this_year",
-                "units_45"
+                "units_45",
+                "certificate_any"
               ]
             }
           },
@@ -4813,7 +4866,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 155,
-              "units_45": 0
+              "units_45": 0,
+              "certificate_any": 0
             }
           },
           "HSW": {
@@ -4937,7 +4991,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 857,
-              "units_45": 3
+              "units_45": "<10",
+              "certificate_any": 0
             }
           },
           "SBS": {
@@ -5062,7 +5117,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 464,
-              "units_45": 1
+              "units_45": "<10",
+              "certificate_any": 0
             }
           },
           "SEM": {
@@ -5187,7 +5243,8 @@
               "ge_certificate": 0,
               "units_60": 0,
               "active_this_year": 675,
-              "units_45": 1
+              "units_45": "<10",
+              "certificate_any": 0
             }
           },
           "(unknown)": {
@@ -5315,6 +5372,7 @@
               "units_60": null,
               "active_this_year": null,
               "units_45": null,
+              "certificate_any": null,
               "suppressed": true
             }
           }
@@ -5328,7 +5386,8 @@
         "ge_certificate": 0,
         "units_60": 0,
         "active_this_year": 3775,
-        "units_45": 5
+        "units_45": "<10",
+        "certificate_any": 0
       }
     }
   },
@@ -5594,7 +5653,8 @@
         "rule": "PRIMARY"
       }
     ],
-    "completion_cells_suppressed": 16,
+    "completion_cells_suppressed": 77,
+    "completion_small_rule": "counts from 1 to 9 published as \"<10\"",
     "completion_report": [
       {
         "where": "Fall 2024 | (unknown)",
@@ -5645,6 +5705,348 @@
         "rule": "COMPLEMENT"
       },
       {
+        "where": "Fall 2024 | ED",
+        "field": "certificate_any",
+        "n": 85,
+        "rule": "COMPLEMENT"
+      },
+      {
+        "where": "Fall 2024 | AHC",
+        "field": "ge_certificate",
+        "n": 374,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | ATST",
+        "field": "degree",
+        "n": 515,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | ATST",
+        "field": "ge_certificate",
+        "n": 515,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | ATST",
+        "field": "units_60",
+        "n": 515,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | BAL",
+        "field": "ge_certificate",
+        "n": 762,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | EHS",
+        "field": "ge_certificate",
+        "n": 142,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | EHS",
+        "field": "units_60",
+        "n": 142,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | HSW",
+        "field": "ge_certificate",
+        "n": 638,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | SBS",
+        "field": "certificate",
+        "n": 558,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | SBS",
+        "field": "ge_certificate",
+        "n": 558,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | SBS",
+        "field": "certificate_any",
+        "n": 558,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | SEM",
+        "field": "certificate",
+        "n": 558,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2024 | AHC",
+        "field": "certificate",
+        "n": 374,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2024 | ATST",
+        "field": "certificate",
+        "n": 515,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2024 | BAL",
+        "field": "certificate",
+        "n": 762,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2024 | EHS",
+        "field": "certificate_any",
+        "n": 142,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2024 | HSW",
+        "field": "certificate",
+        "n": 638,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2024 | SBS",
+        "field": "units_60",
+        "n": 558,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2024 | SEM",
+        "field": "ge_certificate",
+        "n": 558,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2025",
+        "field": "degree",
+        "n": 3824,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025",
+        "field": "ge_certificate",
+        "n": 3824,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025",
+        "field": "units_60",
+        "n": 3824,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2025",
+        "field": "certificate",
+        "n": 3824,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2025 | AHC",
+        "field": "completed",
+        "n": 329,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | AHC",
+        "field": "certificate",
+        "n": 329,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | AHC",
+        "field": "certificate_any",
+        "n": 329,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | ATST",
+        "field": "units_45",
+        "n": 582,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | BAL",
+        "field": "degree",
+        "n": 805,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | BAL",
+        "field": "ge_certificate",
+        "n": 805,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | BAL",
+        "field": "units_60",
+        "n": 805,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | ED",
+        "field": "degree",
+        "n": 52,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | ED",
+        "field": "certificate",
+        "n": 52,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | ED",
+        "field": "units_45",
+        "n": 52,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | ED",
+        "field": "certificate_any",
+        "n": 52,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | EHS",
+        "field": "completed",
+        "n": 156,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | EHS",
+        "field": "certificate",
+        "n": 156,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | EHS",
+        "field": "units_45",
+        "n": 156,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | EHS",
+        "field": "certificate_any",
+        "n": 156,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | HSW",
+        "field": "completed",
+        "n": 744,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | HSW",
+        "field": "degree",
+        "n": 744,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | HSW",
+        "field": "certificate",
+        "n": 744,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | HSW",
+        "field": "units_60",
+        "n": 744,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | HSW",
+        "field": "certificate_any",
+        "n": 744,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SBS",
+        "field": "completed",
+        "n": 554,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SBS",
+        "field": "degree",
+        "n": 554,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SBS",
+        "field": "certificate",
+        "n": 554,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SBS",
+        "field": "ge_certificate",
+        "n": 554,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SBS",
+        "field": "units_60",
+        "n": 554,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SBS",
+        "field": "certificate_any",
+        "n": 554,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SEM",
+        "field": "completed",
+        "n": 602,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SEM",
+        "field": "certificate",
+        "n": 602,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SEM",
+        "field": "ge_certificate",
+        "n": 602,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SEM",
+        "field": "units_60",
+        "n": 602,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | SEM",
+        "field": "certificate_any",
+        "n": 602,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2025 | BAL",
+        "field": "certificate",
+        "n": 805,
+        "rule": "SUBTRACTION"
+      },
+      {
+        "where": "Fall 2026",
+        "field": "units_45",
+        "n": 3777,
+        "rule": "SMALL"
+      },
+      {
         "where": "Fall 2026 | ED",
         "field": "completed",
         "n": 28,
@@ -5687,10 +6089,34 @@
         "rule": "EXTREME"
       },
       {
+        "where": "Fall 2026 | ED",
+        "field": "certificate_any",
+        "n": 28,
+        "rule": "EXTREME"
+      },
+      {
         "where": "Fall 2026 | (unknown)",
         "field": "all",
         "n": 1,
         "rule": "PRIMARY"
+      },
+      {
+        "where": "Fall 2026 | HSW",
+        "field": "units_45",
+        "n": 857,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2026 | SBS",
+        "field": "units_45",
+        "n": 464,
+        "rule": "SMALL"
+      },
+      {
+        "where": "Fall 2026 | SEM",
+        "field": "units_45",
+        "n": 675,
+        "rule": "SMALL"
       }
     ],
     "transfer_cells_suppressed": 1

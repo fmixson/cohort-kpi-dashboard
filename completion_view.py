@@ -10,8 +10,9 @@ Dashboard. Keep the two copies identical: edit one, copy it over the other.
 
 Nothing is computed from student records here. The counts come from the
 snapshot's `completion` blocks (student_data_tool/completion_goal.py), which
-already have small-cell suppression applied. A snapshot built before that
-module existed has no such blocks; every function then draws nothing.
+already have small-cell suppression applied: a count from 1 to 9 arrives as the
+text "<10" and a withheld count as None (F. Mixson, 12/04/2026). A snapshot built
+before that module existed has no such blocks; every function then draws nothing.
 
     goal_section(snapshot)                          # whole college
     goal_section(snapshot, scope="SEM", scope_name="Science, Engineering & Math")
@@ -61,15 +62,43 @@ def _as_of(snapshot: dict) -> dt.date:
         return dt.date.today()
 
 
-def needed(b: dict, goal_pct: float) -> int | None:
-    """More completers needed to reach the goal (same rounding as SFF at a Glance)."""
-    if not b or b.get("completed") is None or not b.get("n"):
+SMALL = "<10"   # how the snapshot publishes a count from 1 to 9
+
+
+def _is_num(v) -> bool:
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def needed(b: dict, goal_pct: float) -> int | str | None:
+    """More completers needed to reach the goal (same rounding as SFF at a Glance).
+    When fewer than 10 have completed, a range ("1,234–1,242") rather than a number."""
+    if not b or not b.get("n"):
         return None
-    return max(0, round(goal_pct / 100 * b["n"]) - b["completed"])
+    k, target = b.get("completed"), round(goal_pct / 100 * b["n"])
+    if k == SMALL:
+        return f"{max(0, target - 9):,}–{max(0, target - 1):,}"
+    if not _is_num(k):
+        return None
+    return max(0, target - k)
 
 
 def _pct(k, n) -> float | None:
-    return k / n if k is not None and n else None
+    return k / n if _is_num(k) and n else None
+
+
+def _count(b: dict, key) -> int | str | None:
+    """A count from the block: a number, SMALL, or None (withheld / missing). The
+    certificate card uses certificate_any when present (it is suppressed as one
+    figure); otherwise it adds certificate and ge_certificate."""
+    if key == ("certificate", "ge_certificate") and "certificate_any" in b:
+        return b.get("certificate_any")
+    keys = key if isinstance(key, tuple) else (key,)
+    vals = [b.get(k_) for k_ in keys if k_ in b]   # older snapshots have no ge_certificate
+    if not vals:
+        return None
+    if len(vals) == 1:
+        return vals[0] if (_is_num(vals[0]) or vals[0] == SMALL) else None
+    return sum(vals) if all(_is_num(v) for v in vals) else None
 
 
 # ---------------------------------------------------------------- pieces
@@ -133,7 +162,12 @@ def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> floa
     # groups don't overlap (a student with a degree is counted only under degrees),
     # so they add up to the completion tile.
     c1, c2, c3, c4 = st.columns(4)
-    if rate is None:
+    if k == SMALL and n:
+        c1.markdown(_tile("5-year completion to date", f"under {10 / n:.1%}", f"fewer than 10 of {n:,} · {who}",
+                          RED if 1000 / n < base else NAVY,
+                          "Fewer than 10 students have completed so far; the exact count is not published."),
+                    unsafe_allow_html=True)
+    elif rate is None:
         c1.markdown(_tile("5-year completion to date", WITHHELD[0], WITHHELD[1], GRAY), unsafe_allow_html=True)
     else:
         c1.markdown(_tile("5-year completion to date", f"{rate:.1%}", f"{k:,} of {n:,} · {who}",
@@ -152,21 +186,25 @@ def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> floa
          "Completed 60 or more degree-applicable units but has not yet earned a degree, certificate or "
          "GE pattern certification."),
     ]:
-        keys = key if isinstance(key, tuple) else (key,)
-        vals = [b.get(k_) for k_ in keys if k_ in b]   # older snapshots have no ge_certificate
-        v = None if not vals or any(x is None for x in vals) else sum(vals)
-        if v is None or not n:
+        v = _count(b, key)
+        if v == SMALL and n:
+            col.markdown(_tile(label, f"under {10 / n:.1%}", f"fewer than 10 of {n:,} · {who}", NAVY,
+                               tip + " Fewer than 10 students; the exact count is not published."),
+                         unsafe_allow_html=True)
+        elif v is None or not n:
             col.markdown(_tile(label, WITHHELD[0], WITHHELD[1], GRAY), unsafe_allow_html=True)
         else:
             col.markdown(_tile(label, f"{v / n:.1%}", f"{v:,} of {n:,} · {who}", NAVY, tip),
                          unsafe_allow_html=True)
     # Row 2: what it takes to reach the goal, and the students still on the way.
     d1, d2, d3 = st.columns(3)
-    if rate is None:
+    need = needed(b, goal)
+    if need is None:
         d1.markdown(_tile(f"More completers needed for {goal:.0f}%", WITHHELD[0], WITHHELD[1], GRAY),
                     unsafe_allow_html=True)
     else:
-        d1.markdown(_tile(f"More completers needed for {goal:.0f}%", f"{needed(b, goal):,}", f"by spring {gy}"),
+        d1.markdown(_tile(f"More completers needed for {goal:.0f}%",
+                          need if isinstance(need, str) else f"{need:,}", f"by spring {gy}"),
                     unsafe_allow_html=True)
     for col, key, label, tip in [
         (d2, "active_this_year", "Active this year",
@@ -175,8 +213,11 @@ def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> floa
         (d3, "units_45", "Completed 45+ units",
          "Completed 45 or more degree-applicable units so far, including those who have completed."),
     ]:
-        v = b.get(key)
-        if v is None:
+        v = _count(b, key)
+        if v == SMALL:
+            col.markdown(_tile(label, SMALL, f"fewer than 10 of the {who}", NAVY,
+                               tip + " The exact count is not published."), unsafe_allow_html=True)
+        elif v is None or not n:
             col.markdown(_tile(label, WITHHELD[0], WITHHELD[1], GRAY), unsafe_allow_html=True)
         else:
             col.markdown(_tile(label, f"{v:,}", f"{v / n:.0%} of the {who}", NAVY, tip), unsafe_allow_html=True)
@@ -248,8 +289,9 @@ def cohort_completed(snapshot: dict | None, cohort: str, scope: str | None = Non
     fall = _fall(cohort)
     as_of = _as_of(snapshot)
     who = "" if scope is None else f" in {html.escape(scope_name or scope)}"
-    if not b or b.get("completed") is None or not b.get("n"):
-        msg = ("Withheld: too few students to report safely." if b and b.get("n")
+    if not b or not _is_num(b.get("completed")) or not b.get("n"):
+        msg = ("fewer than 10 students so far." if b and b.get("completed") == SMALL else
+               "Withheld: too few students to report safely." if b and b.get("n")
                else "No completion figures for this group yet.")
         st.markdown(f"<div style='border:1px solid {BORDER};border-radius:10px;padding:1rem 1.2rem;background:white;"
                     f"color:{GRAY};margin-bottom:1rem;'>Completed so far · {html.escape(cohort)}{who}: {msg}</div>",
@@ -271,7 +313,8 @@ def cohort_completed(snapshot: dict | None, cohort: str, scope: str | None = Non
     parts = [("degree", "earned a degree"), ("certificate", "earned a certificate (no degree)"),
              ("ge_certificate", "earned a GE pattern certification (CSU GE / IGETC / Cal-GETC) only"),
              ("units_60", "completed 60+ units (no award yet)")]
-    how = " · ".join(f"{b[f]:,} {txt}" if b.get(f) is not None else f"{txt}: withheld" for f, txt in parts
+    how = " · ".join(f"{b[f]:,} {txt}" if _is_num(b.get(f)) else
+                     f"fewer than 10 {txt}" if b.get(f) == SMALL else f"{txt}: withheld" for f, txt in parts
                      if f in b)          # older snapshots have no ge_certificate count
     st.markdown(
         f"<div style='border:1px solid {BORDER};border-radius:10px;padding:1rem 1.2rem 0.9rem 1.2rem;"

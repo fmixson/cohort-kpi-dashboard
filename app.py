@@ -382,11 +382,16 @@ st.markdown(
 st.caption("Green = at/above its annual goal · Red = below goal · Navy = no goal defined for that metric · "
            "Gray = no data or withheld (fewer than 10 students).")
 
+# Transfers are college-wide only (the NSC files can't be linked to an LCP yet), so
+# the section is hidden while an LCP is picked rather than showing college figures.
 if transfer_view is not None and (snapshot or {}).get("transfers"):
     st.divider()
-    transfer_view.section(snapshot)
-    if scope != ALL_LCPS:
-        st.caption("Transfers are shown for the whole college; LCP-level transfer figures aren't in this data yet.")
+    if scope == ALL_LCPS:
+        transfer_view.section(snapshot)
+    else:
+        st.subheader("Transfer to Four-Year Colleges")
+        st.caption("Transfer figures are available for the whole college only. Choose All LCPs at the top "
+                   "of the page to see them.")
 
 st.divider()
 st.subheader("Cohort Journey")
