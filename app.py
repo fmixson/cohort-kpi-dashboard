@@ -383,15 +383,10 @@ st.caption("Green = at/above its annual goal · Red = below goal · Navy = no go
            "Gray = no data or withheld (fewer than 10 students).")
 
 # Transfers are college-wide only (the NSC files can't be linked to an LCP yet), so
-# the section is hidden while an LCP is picked rather than showing college figures.
-if transfer_view is not None and (snapshot or {}).get("transfers"):
+# the whole section is left out while an LCP is picked.
+if transfer_view is not None and (snapshot or {}).get("transfers") and scope == ALL_LCPS:
     st.divider()
-    if scope == ALL_LCPS:
-        transfer_view.section(snapshot)
-    else:
-        st.subheader("Transfer to Four-Year Colleges")
-        st.caption("Transfer figures are available for the whole college only. Choose All LCPs at the top "
-                   "of the page to see them.")
+    transfer_view.section(snapshot)
 
 st.divider()
 st.subheader("Cohort Journey")
@@ -411,10 +406,8 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-# The same two rows of completion cards as the top of the page, for the cohort
-# and LCP chosen above (replaces the "X of N have completed so far" panel).
-if completion_view is not None:
-    completion_view.cohort_cards(snapshot, cohort_label, _scope_code, _scope_name)
+# (The completion cards that used to repeat here were removed 12/04/2026 at
+# F. Mixson's request: the cards at the top of the page already show them.)
 
 # Approved takeaways and actions for whatever is currently selected --
 # institution when the scope is All LCPs, that pathway's own when one is chosen.
