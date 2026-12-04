@@ -236,16 +236,60 @@ st.caption(
     "richer breakdowns, and a useful cross-check against the official figures."
 )
 
-# ---- Students First Framework goal (same panels as SFF at a Glance) -------
-# Whole college, Fall 2024 cohort. Draws nothing for a snapshot built before
-# student_data_tool started exporting completion counts.
-if completion_view is not None:
-    completion_view.goal_section(snapshot)
+# ---- Selectors (top of the page) ------------------------------------------
+# The LCP choice drives the whole page: the completion cards, the Institutional
+# Overview table and the Cohort Journey. The cohort choice drives the Cohort
+# Journey (the goal cards always show the goal cohort, Fall 2024).
+# `segments` carries the full metric set computed per LCP, produced by the
+# export in student_data_tool. "(unknown)" -- students with no LCP recorded --
+# is hidden from the filter; they are still counted in the All LCPs figures.
+_lcp_codes = sorted({k for c in cohorts.values()
+                     for k in ((c.get("segments") or {}).get("LCP") or {})
+                     if k != "(unknown)"}, key=lcp_label)
+_default_cohort = "Fall 2024" if "Fall 2024" in cohort_labels else cohort_labels[0]
+_sel_cohort, _sel_lcp = st.columns(2)
+with _sel_cohort:
+    cohort_label = st.selectbox(
+        "Select a cohort", cohort_labels, index=cohort_labels.index(_default_cohort),
+        help="Used by the Cohort Journey below. The goal cards at the top always show the "
+             "goal cohort (Fall 2024).")
+scope = ALL_LCPS
+with _sel_lcp:
+    if _lcp_codes:
+        options = [ALL_LCPS] + _lcp_codes
+        scope = st.selectbox("LCP / Division", options, index=0, format_func=lcp_label,
+                             key="lcp_select",
+                             help="Changes the cards, the Institutional Overview table and the "
+                                  "Cohort Journey to this LCP.")
+    else:
+        st.caption(
+            "This snapshot has no per-LCP figures yet — rebuild it from student_data_tool "
+            "with the segments export to enable the LCP filter."
+        )
+_scope_code = None if scope == ALL_LCPS else scope
+_scope_name = None if scope == ALL_LCPS else lcp_label(scope)
+_scope_suffix = "" if scope == ALL_LCPS else f" · {lcp_label(scope)}"
 
-st.subheader("Institutional Overview — All Cohorts")
+
+def scoped(cohort_data: dict) -> dict | None:
+    """The cohort's figures for the selected LCP (the cohort itself for All LCPs).
+    None when that cohort has no figures for the LCP."""
+    if _scope_code is None:
+        return cohort_data
+    return ((cohort_data.get("segments") or {}).get("LCP") or {}).get(_scope_code)
+
+
+# ---- Students First Framework goal (same panels as SFF at a Glance) -------
+# Fall 2024 cohort, whole college or the selected LCP. Draws nothing for a
+# snapshot built before student_data_tool started exporting completion counts.
+if completion_view is not None:
+    completion_view.goal_section(snapshot, _scope_code, _scope_name)
+
+st.subheader("Institutional Overview — All Cohorts" + _scope_suffix)
 st.caption(
-    "Current standing for every tracked cohort, side by side — always institution-wide. "
-    "Select a cohort below for the full year-by-year journey, filterable by LCP."
+    "Current standing for every tracked cohort, side by side"
+    + (" — whole college." if scope == ALL_LCPS else f" — {lcp_label(scope)} students only.")
+    + " Pick an LCP at the top of the page to change it."
 )
 
 # This table's row order follows the same general principle as the rest
@@ -274,23 +318,31 @@ def _overview_metric(cohort_data, key):
     return cohort_data.get("overall", {}).get(key)
 
 
+_table = {label: scoped(cohorts[label]) or {} for label in cohort_labels}
+
+
+def _n_txt(d: dict) -> str:
+    n = d.get("n_students")
+    return f"{n:,} students" if isinstance(n, (int, float)) else "no data"
+
+
 header_cells = "".join(
     f"<th style='padding:0.55rem 0.9rem;text-align:center;color:white;background:{NAVY};"
     f"font-size:0.8rem;white-space:nowrap;'>{label}<br><span style='font-weight:400;color:{ICE};'>"
-    f"{cohorts[label]['n_students']:,} students</span></th>"
+    f"{_n_txt(_table[label])}</span></th>"
     for label in cohort_labels
 )
 
 metric_rows = ""
 for key in OVERVIEW_ROW_ORDER:
-    sample_metric = next((_overview_metric(cohorts[l], key) for l in cohort_labels if _overview_metric(cohorts[l], key)), None)
+    sample_metric = next((_overview_metric(_table[l], key) for l in cohort_labels if _overview_metric(_table[l], key)), None)
     if sample_metric is None:
         continue
     # Goal shown under the metric name. Goals are the same for every cohort;
     # take the first one present, since an immature cohort can carry None
     # (Fall 2026 completion goals are withheld during its first term).
     row_goal = next((m["target"] for l in cohort_labels
-                     if (m := _overview_metric(cohorts[l], key)) and m.get("target") is not None),
+                     if (m := _overview_metric(_table[l], key)) and m.get("target") is not None),
                     None)
     goal_txt = f"Goal: {row_goal:.0f}%" if row_goal is not None else "No goal set"
     cells = (f"<td style='padding:0.55rem 0.9rem;font-weight:600;color:#2A2A2A;"
@@ -298,11 +350,17 @@ for key in OVERVIEW_ROW_ORDER:
              f"<div style='font-size:0.75rem;font-weight:400;font-style:italic;color:{GRAY};'>"
              f"{goal_txt}</div></td>")
     for label in cohort_labels:
-        m = _overview_metric(cohorts[label], key)
+        m = _overview_metric(_table[label], key)
         val = m["value"] if m else None
         target = m["target"] if m else None
         color = status_color(val, target)
-        val_txt = f"{val:.0f}%" if val is not None else "N/A"
+        if val is not None:
+            val_txt = f"{val:.0f}%"
+        elif m and m.get("suppressed"):
+            val_txt = ("<span title='Too few students in this group to report safely' "
+                       "style='font-size:0.8rem;font-weight:600;'>Withheld</span>")
+        else:
+            val_txt = "N/A"
         cells += (f"<td style='padding:0.55rem 0.9rem;text-align:center;font-weight:700;"
                   f"color:{color};font-size:1rem;'>{val_txt}</td>")
     metric_rows += f"<tr>{cells}</tr>"
@@ -321,56 +379,22 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-st.caption("Green = at/above its annual goal · Red = below goal · Navy = no goal defined for that metric · Gray = no data.")
+st.caption("Green = at/above its annual goal · Red = below goal · Navy = no goal defined for that metric · "
+           "Gray = no data or withheld (fewer than 10 students).")
 
 if transfer_view is not None and (snapshot or {}).get("transfers"):
     st.divider()
     transfer_view.section(snapshot)
+    if scope != ALL_LCPS:
+        st.caption("Transfers are shown for the whole college; LCP-level transfer figures aren't in this data yet.")
 
 st.divider()
 st.subheader("Cohort Journey")
-_default_cohort = "Fall 2024" if "Fall 2024" in cohort_labels else cohort_labels[0]
-cohort_label = st.selectbox("Select a cohort", cohort_labels, index=cohort_labels.index(_default_cohort))
-data = cohorts[cohort_label]
-
-# ---- LCP scope selector -------------------------------------------------
-# `segments` carries the full metric set computed per LCP, produced by the
-# export in student_data_tool. Selecting one simply swaps which node feeds
-# every card below -- no other change is needed. The dropdown shows full
-# names via lcp_label() while the underlying value stays the code.
-segments = (data.get("segments") or {}).get("LCP", {})
-scope = ALL_LCPS
-if segments:
-    # "(unknown)" -- students with no LCP recorded -- is hidden from the
-    # filter. They are still counted in the All LCPs figures.
-    options = [ALL_LCPS] + sorted((k for k in segments if k != "(unknown)"),
-                                  key=lcp_label)
-
-    # Remember the chosen LCP across cohort changes. Cohorts do not all carry
-    # the same LCP list (e.g. "(unknown)" is absent from some), and Streamlit
-    # treats a changed option list as a brand-new widget -- which silently
-    # reset the selection to All LCPs. The choice is kept in session state and
-    # passed back in as the default; it falls back to All LCPs only when the
-    # newly selected cohort really has no figures for that LCP.
-    _choice = st.session_state.get("lcp_choice", ALL_LCPS)
-    if _choice not in options:
-        _choice = ALL_LCPS
-
-    def _remember_lcp():
-        st.session_state["lcp_choice"] = st.session_state["lcp_select"]
-
-    scope = st.selectbox("LCP / Division", options, index=options.index(_choice),
-                         format_func=lcp_label, key="lcp_select",
-                         on_change=_remember_lcp)
-    if scope != ALL_LCPS:
-        data = segments[scope]
-else:
-    st.caption(
-        "This snapshot has no per-LCP figures yet — rebuild it from student_data_tool "
-        "with the segments export to enable the LCP filter."
-    )
-
-_scope_suffix = "" if scope == ALL_LCPS else f" · {lcp_label(scope)}"
+st.caption("Follows the cohort and LCP picked at the top of the page.")
+data = scoped(cohorts[cohort_label])
+if data is None:
+    st.info(f"No {cohort_label} figures for {lcp_label(scope)} in this data.")
+    st.stop()
 
 st.markdown(
     f"""
@@ -385,9 +409,7 @@ st.markdown(
 # The same two rows of completion cards as the top of the page, for the cohort
 # and LCP chosen above (replaces the "X of N have completed so far" panel).
 if completion_view is not None:
-    completion_view.cohort_cards(snapshot, cohort_label,
-                                 None if scope == ALL_LCPS else scope,
-                                 None if scope == ALL_LCPS else lcp_label(scope))
+    completion_view.cohort_cards(snapshot, cohort_label, _scope_code, _scope_name)
 
 # Approved takeaways and actions for whatever is currently selected --
 # institution when the scope is All LCPs, that pathway's own when one is chosen.
@@ -432,4 +454,4 @@ st.caption(
     "Goals shown mirror the KPI Weekly Report's own annual targets for the same metrics. Rates other than "
     "the units milestone are 'as of this data pull' rather than paced to a specific week, since student-level "
     "extracts don't carry the workbook's own weekly snapshot structure."
-)
+)
