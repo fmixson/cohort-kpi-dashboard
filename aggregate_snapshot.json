@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:39:25",
+  "generated_at": "2026-12-04T13:12:07",
   "data_as_of": "2026-11-30",
   "source": "student_data_tool (de-identified student-level extract)",
   "cohorts": {
@@ -140,10 +140,10 @@
             "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
           },
           "persistence_ff": {
-            "value": null,
+            "value": 64.7,
             "target": null,
-            "n": 0,
-            "available": false,
+            "n": 3634,
+            "available": true,
             "label": "Persistence, Fall-to-Fall",
             "note": "Year 1 to Year 2"
           },
@@ -522,10 +522,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 70.1,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 374,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -722,10 +722,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 57.9,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 515,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -922,10 +922,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 60.0,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 762,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -1122,10 +1122,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 23.5,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 85,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -1322,10 +1322,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 73.2,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 142,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -1522,10 +1522,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 61.6,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 638,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -1722,10 +1722,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 75.4,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 558,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -1922,10 +1922,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 71.3,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 558,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -2124,7 +2124,7 @@
                 "persistence_ff": {
                   "value": null,
                   "target": null,
-                  "n": 0,
+                  "n": 2,
                   "available": false,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
@@ -2336,10 +2336,10 @@
             "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
           },
           "persistence_ff": {
-            "value": null,
+            "value": 61.9,
             "target": null,
-            "n": 0,
-            "available": false,
+            "n": 3824,
+            "available": true,
             "label": "Persistence, Fall-to-Fall",
             "note": "Year 1 to Year 2"
           },
@@ -2670,10 +2670,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 66.6,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 329,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -2836,10 +2836,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 48.5,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 582,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -3002,10 +3002,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 53.7,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 805,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -3168,10 +3168,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 17.3,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 52,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -3334,10 +3334,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 71.8,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 156,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -3500,10 +3500,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 65.1,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 744,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -3666,10 +3666,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 75.8,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 554,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
@@ -3832,10 +3832,10 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": null,
+                  "value": 67.9,
                   "target": null,
-                  "n": 0,
-                  "available": false,
+                  "n": 602,
+                  "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
