@@ -65,6 +65,6 @@ def section(snapshot: dict | None) -> bool:
                     f"<td style='padding:0.5rem 0.8rem;font-size:0.85rem;color:{INK};font-weight:600'>Where they "
                     f"transferred</td>{cells}</tr></table></div>", unsafe_allow_html=True)
     st.caption("UC / CSU / CA private / out of state = first four-year college, as a share of the students who "
-               "transferred. — = not yet available, or withheld because fewer than 10 students sit behind it. "
+               "transferred. — = not yet available. "
                + html.escape(t.get("definition", "")))
     return True
