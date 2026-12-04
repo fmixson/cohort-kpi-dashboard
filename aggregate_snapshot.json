@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:43:43",
+  "generated_at": "2026-12-04T12:26:41",
   "data_as_of": "2026-11-30",
   "source": "student_data_tool (de-identified student-level extract)",
   "cohorts": {
@@ -421,22 +421,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 17,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 17,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
                 "value": 13.4,
@@ -1242,22 +1240,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 7,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 7,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
                 "value": 26.8,
@@ -1650,22 +1646,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 100.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 100.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
                 "value": 20.4,
@@ -1855,22 +1849,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 28.6,
                 "target": 20.0,
                 "n": 7,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 14.3,
                 "target": 20.0,
                 "n": 7,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2*",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
                 "value": 10.4,
@@ -2076,22 +2068,20 @@
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 2,
-                "available": false,
+                "available": true,
                 "label": "Any Award Earned (ever)",
-                "note": "Degree or certificate, as of this data pull",
-                "suppressed": true
+                "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 2,
-                "available": false,
+                "available": true,
                 "label": "Earned 60+ Units",
-                "note": "Total completed units, as of this data pull",
-                "suppressed": true
+                "note": "Total completed units, as of this data pull"
               },
               "graduated": {
                 "value": null,
@@ -2105,13 +2095,12 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": null,
+                  "value": 100.0,
                   "target": 80.0,
                   "n": 2,
-                  "available": false,
+                  "available": true,
                   "label": "CSEP/DPP Finalized",
-                  "note": "By end of this year",
-                  "suppressed": true
+                  "note": "By end of this year"
                 },
                 "units_attempted": {
                   "value": null,
@@ -2140,13 +2129,12 @@
               },
               "2": {
                 "csep_dpp": {
-                  "value": null,
+                  "value": 100.0,
                   "target": 80.0,
                   "n": 2,
-                  "available": false,
+                  "available": true,
                   "label": "CSEP/DPP Finalized",
-                  "note": "By end of this year",
-                  "suppressed": true
+                  "note": "By end of this year"
                 },
                 "units_attempted": {
                   "value": null,
@@ -2183,13 +2171,12 @@
               },
               "3": {
                 "csep_dpp": {
-                  "value": null,
+                  "value": 100.0,
                   "target": 80.0,
                   "n": 2,
-                  "available": false,
+                  "available": true,
                   "label": "CSEP/DPP Finalized",
-                  "note": "By end of this year",
-                  "suppressed": true
+                  "note": "By end of this year"
                 },
                 "units_attempted": {
                   "value": null,
@@ -2208,13 +2195,12 @@
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "persistence_f3": {
-                  "value": null,
+                  "value": 0.0,
                   "target": null,
                   "n": 1,
-                  "available": false,
+                  "available": true,
                   "label": "Persistence, Fall-to-3rd Fall (approx.)",
-                  "note": "Approximated from unit-attempt growth*",
-                  "suppressed": true
+                  "note": "Approximated from unit-attempt growth*"
                 }
               }
             },
@@ -2615,22 +2601,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 40.0,
                 "target": 20.0,
                 "n": 5,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 20.0,
                 "target": 20.0,
                 "n": 5,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "any_award": {
                 "value": 0.6,
@@ -3292,13 +3276,12 @@
                 "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 10,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "any_award": {
                 "value": 3.8,
@@ -3617,22 +3600,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "any_award": {
                 "value": 1.3,
@@ -3785,22 +3766,20 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY2",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "any_award": {
                 "value": 0.8,
@@ -4278,13 +4257,12 @@
                 "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 14,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
                 "value": 0.0,
@@ -4635,13 +4613,12 @@
                 "note": "Ever completed -- Year 1 in progress"
               },
               "math_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 24,
-                "available": false,
+                "available": true,
                 "label": "Transfer-Level Math Completed",
-                "note": "Ever completed -- Year 1 in progress",
-                "suppressed": true
+                "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
                 "value": null,
@@ -4660,22 +4637,20 @@
                 "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 28,
-                "available": false,
+                "available": true,
                 "label": "Any Award Earned (ever)",
-                "note": "Degree or certificate, as of this data pull",
-                "suppressed": true
+                "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 28,
-                "available": false,
+                "available": true,
                 "label": "Earned 60+ Units",
-                "note": "Total completed units, as of this data pull",
-                "suppressed": true
+                "note": "Total completed units, as of this data pull"
               },
               "graduated": {
                 "value": null,
@@ -4780,22 +4755,20 @@
                 "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 40.0,
                 "target": 20.0,
                 "n": 5,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 5,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
                 "value": 0.0,
@@ -4914,13 +4887,12 @@
                 "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 27,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
                 "value": 0.1,
@@ -5031,22 +5003,20 @@
                 "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 100.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
                 "value": 0.0,
@@ -5157,22 +5127,20 @@
                 "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
-                "value": null,
+                "value": 16.7,
                 "target": 20.0,
                 "n": 6,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Attempted",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": null,
+                "value": 0.0,
                 "target": 20.0,
                 "n": 6,
-                "available": false,
+                "available": true,
                 "label": "CTE Units Completed",
-                "note": "9+ CTE units, CTE Certificate students, AY1",
-                "suppressed": true
+                "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
                 "value": 0.1,
@@ -5299,22 +5267,20 @@
                 "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "any_award": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "Any Award Earned (ever)",
-                "note": "Degree or certificate, as of this data pull",
-                "suppressed": true
+                "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": null,
+                "value": 0.0,
                 "target": null,
                 "n": 1,
-                "available": false,
+                "available": true,
                 "label": "Earned 60+ Units",
-                "note": "Total completed units, as of this data pull",
-                "suppressed": true
+                "note": "Total completed units, as of this data pull"
               },
               "graduated": {
                 "value": null,
@@ -5328,13 +5294,12 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": null,
+                  "value": 100.0,
                   "target": 80.0,
                   "n": 1,
-                  "available": false,
+                  "available": true,
                   "label": "CSEP/DPP Finalized",
-                  "note": "By end of this year",
-                  "suppressed": true
+                  "note": "By end of this year"
                 },
                 "units_attempted": {
                   "value": null,
@@ -5353,13 +5318,12 @@
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": null,
+                  "value": 100.0,
                   "target": null,
                   "n": 1,
-                  "available": false,
+                  "available": true,
                   "label": "Persistence, Fall-to-Spring",
-                  "note": "Year 1",
-                  "suppressed": true
+                  "note": "Year 1"
                 }
               }
             },
@@ -5398,261 +5362,8 @@
     "returning_grad_students": 310
   },
   "disclosure_control": {
-    "segment_cells_suppressed": 36,
-    "segment_report": [
-      {
-        "where": "Fall 2024 | AHC",
-        "metric": "cte_units_attempted",
-        "n": 17,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2024 | AHC",
-        "metric": "cte_units_completed",
-        "n": 17,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2024 | EHS",
-        "metric": "cte_units_attempted",
-        "n": 7,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | EHS",
-        "metric": "cte_units_completed",
-        "n": 7,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | SBS",
-        "metric": "cte_units_attempted",
-        "n": 1,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | SBS",
-        "metric": "cte_units_completed",
-        "n": 1,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | SEM",
-        "metric": "cte_units_attempted",
-        "n": 7,
-        "value": 28.6,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | SEM",
-        "metric": "cte_units_completed",
-        "n": 7,
-        "value": 14.3,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | (unknown)",
-        "metric": "any_award",
-        "n": 2,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | (unknown)",
-        "metric": "units_60_plus",
-        "n": 2,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | (unknown) | AY1",
-        "metric": "csep_dpp",
-        "n": 2,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | (unknown) | AY2",
-        "metric": "csep_dpp",
-        "n": 2,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | (unknown) | AY3",
-        "metric": "csep_dpp",
-        "n": 2,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2024 | (unknown) | AY3",
-        "metric": "persistence_f3",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2025 | AHC",
-        "metric": "cte_units_attempted",
-        "n": 5,
-        "value": 40.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2025 | AHC",
-        "metric": "cte_units_completed",
-        "n": 5,
-        "value": 20.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2025 | EHS",
-        "metric": "cte_units_completed",
-        "n": 10,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2025 | SBS",
-        "metric": "cte_units_attempted",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2025 | SBS",
-        "metric": "cte_units_completed",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2025 | SEM",
-        "metric": "cte_units_attempted",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2025 | SEM",
-        "metric": "cte_units_completed",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | AHC",
-        "metric": "cte_units_completed",
-        "n": 14,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2026 | ED",
-        "metric": "math_completed",
-        "n": 24,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2026 | ED",
-        "metric": "any_award",
-        "n": 28,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2026 | ED",
-        "metric": "units_60_plus",
-        "n": 28,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2026 | EHS",
-        "metric": "cte_units_attempted",
-        "n": 5,
-        "value": 40.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | EHS",
-        "metric": "cte_units_completed",
-        "n": 5,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | HSW",
-        "metric": "cte_units_completed",
-        "n": 27,
-        "value": 0.0,
-        "rule": "EXTREME"
-      },
-      {
-        "where": "Fall 2026 | SBS",
-        "metric": "cte_units_attempted",
-        "n": 1,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | SBS",
-        "metric": "cte_units_completed",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | SEM",
-        "metric": "cte_units_attempted",
-        "n": 6,
-        "value": 16.7,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | SEM",
-        "metric": "cte_units_completed",
-        "n": 6,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | (unknown)",
-        "metric": "any_award",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | (unknown)",
-        "metric": "units_60_plus",
-        "n": 1,
-        "value": 0.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | (unknown) | AY1",
-        "metric": "csep_dpp",
-        "n": 1,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      },
-      {
-        "where": "Fall 2026 | (unknown) | AY1",
-        "metric": "persistence_fs",
-        "n": 1,
-        "value": 100.0,
-        "rule": "PRIMARY"
-      }
-    ],
+    "segment_cells_suppressed": 0,
+    "segment_report": [],
     "completion_cells_suppressed": 77,
     "completion_small_rule": "counts from 1 to 9 published as \"<10\"",
     "completion_report": [

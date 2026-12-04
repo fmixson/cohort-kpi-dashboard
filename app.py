@@ -356,6 +356,12 @@ for key in OVERVIEW_ROW_ORDER:
         color = status_color(val, target)
         if val is not None:
             val_txt = f"{val:.0f}%"
+            _n = m.get("n")
+            if isinstance(_n, (int, float)) and _n < 10:
+                # Rates from fewer than 10 students are shown (F. Mixson, 12/04/2026);
+                # say how many so a 0% or 100% isn't over-read.
+                val_txt += (f"<div style='font-size:0.7rem;font-weight:400;color:{GRAY};'>"
+                            f"{_n:.0f} student{'s' if _n != 1 else ''}</div>")
         elif m and m.get("suppressed"):
             val_txt = ("<span title='Too few students in this group to report safely' "
                        "style='font-size:0.8rem;font-weight:600;'>Withheld</span>")
@@ -380,7 +386,8 @@ st.markdown(
     unsafe_allow_html=True,
 )
 st.caption("Green = at/above its annual goal · Red = below goal · Navy = no goal defined for that metric · "
-           "Gray = no data or withheld (fewer than 10 students).")
+           "Gray = no data. Where fewer than 10 students are behind a rate, the number of students is shown "
+           "under it.")
 
 # Transfers are college-wide only (the NSC files can't be linked to an LCP yet), so
 # the whole section is left out while an LCP is picked.
