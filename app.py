@@ -239,7 +239,7 @@ st.caption(
 # ---- Selectors (top of the page) ------------------------------------------
 # The LCP choice drives the whole page: the completion cards, the Institutional
 # Overview table and the Cohort Journey. The cohort choice drives the Cohort
-# Journey (the goal cards always show the goal cohort, Fall 2024).
+# Journey and the completion cards at the top, as on SFF at a Glance (F. Mixson, 12/08/2026).
 # `segments` carries the full metric set computed per LCP, produced by the
 # export in student_data_tool. "(unknown)" -- students with no LCP recorded --
 # is hidden from the filter; they are still counted in the All LCPs figures.
@@ -251,8 +251,8 @@ _sel_cohort, _sel_lcp = st.columns(2)
 with _sel_cohort:
     cohort_label = st.selectbox(
         "Select a cohort", cohort_labels, index=cohort_labels.index(_default_cohort),
-        help="Used by the Cohort Journey below. The goal cards at the top always show the "
-             "goal cohort (Fall 2024).")
+        help="Changes the completion cards at the top and the Cohort Journey to this cohort "
+             "(like the group buttons on SFF at a Glance).")
 scope = ALL_LCPS
 with _sel_lcp:
     if _lcp_codes:
@@ -280,10 +280,10 @@ def scoped(cohort_data: dict) -> dict | None:
 
 
 # ---- Students First Framework goal (same panels as SFF at a Glance) -------
-# Fall 2024 cohort, whole college or the selected LCP. Draws nothing for a
+# The selected cohort (Fall 2024 by default), whole college or the selected LCP. Draws nothing for a
 # snapshot built before student_data_tool started exporting completion counts.
 if completion_view is not None:
-    completion_view.goal_section(snapshot, _scope_code, _scope_name)
+    completion_view.goal_section(snapshot, _scope_code, _scope_name, cohort=cohort_label)
 
 st.subheader("Institutional Overview — All Cohorts" + _scope_suffix)
 st.caption(

@@ -196,8 +196,29 @@ def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> floa
         else:
             col.markdown(_tile(label, f"{v / n:.1%}", f"{v:,} of {n:,} · {who}", NAVY, tip),
                          unsafe_allow_html=True)
-    # Row 2: what it takes to reach the goal, and the students still on the way.
-    d1, d2, d3 = st.columns(3)
+    # Row 2: what it takes to reach the goal, and the students still on the way. Same four cards as
+    # SFF at a Glance (F. Mixson, 12/08/2026). A block without the no-award counts (older snapshot,
+    # or the LCP dashboard's own data) falls back to Active this year + Completed 45+ units.
+    sff_row = "active_no_award" in b
+    cards = [
+        ("active_this_year", "Active this year",
+         "Attempted degree-applicable units this academic year (summer and fall onward). The student-level file has "
+         "no current-term enrollment flag, so this counts students with new units attempted this year."),
+    ]
+    if sff_row:
+        cards += [
+            ("active_no_award", "Active, no award yet",
+             "Active this year (attempted degree-applicable units) and has not yet earned a degree, a certificate or "
+             "a GE pattern certification."),
+            ("units_45_active_no_award", "45+ units, active, no award yet",
+             "Completed 45 or more degree-applicable units, active this year, and has not yet earned a degree, a "
+             "certificate or a GE pattern certification: the students closest to finishing."),
+        ]
+    else:
+        cards += [("units_45", "Completed 45+ units",
+                   "Completed 45 or more degree-applicable units so far, including those who have completed.")]
+    cols = st.columns(1 + len(cards))
+    d1 = cols[0]
     need = needed(b, goal)
     if need is None:
         d1.markdown(_tile(f"More completers needed for {goal:.0f}%", WITHHELD[0], WITHHELD[1], GRAY),
@@ -206,13 +227,7 @@ def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> floa
         d1.markdown(_tile(f"More completers needed for {goal:.0f}%",
                           need if isinstance(need, str) else f"{need:,}", f"by spring {gy}"),
                     unsafe_allow_html=True)
-    for col, key, label, tip in [
-        (d2, "active_this_year", "Active this year",
-         "Attempted degree-applicable units this academic year (summer and fall onward). The student-level file has "
-         "no current-term enrollment flag, so this counts students with new units attempted this year."),
-        (d3, "units_45", "Completed 45+ units",
-         "Completed 45 or more degree-applicable units so far, including those who have completed."),
-    ]:
+    for col, (key, label, tip) in zip(cols[1:], cards):
         v = _count(b, key)
         if v == SMALL:
             col.markdown(_tile(label, SMALL, f"fewer than 10 of the {who}", NAVY,
@@ -225,20 +240,23 @@ def _card_rows(b: dict, cohort: str, goal: float, base: float, who: str) -> floa
 
 
 def goal_section(snapshot: dict | None, scope: str | None = None, scope_name: str | None = None,
-                 banner: bool = True) -> bool:
-    """Four tiles and the goal bar for the goal cohort (Fall 2024). Returns False
-    (and draws nothing) when the snapshot carries no completion figures."""
+                 banner: bool = True, cohort: str | None = None) -> bool:
+    """The two rows of cards and the goal bar for one cohort: the goal cohort (Fall 2024) by
+    default, or `cohort` (the KPI dashboard's cohort picker, like SFF at a Glance's group
+    buttons). Returns False (and draws nothing) when the snapshot carries no completion figures."""
     cfg = settings(snapshot)
     if not has_completion(snapshot):
         return False
-    goal_cohort, goal, base = cfg["goal_cohort"], cfg["goal_pct"], cfg["baseline_pct"]
-    gy, fall = cfg.get("goal_year"), _fall(cfg["goal_cohort"])
+    goal, base = cfg["goal_pct"], cfg["baseline_pct"]
+    goal_cohort = cohort or cfg["goal_cohort"]
+    fall = _fall(goal_cohort)
+    gy = cfg.get("goal_year") if goal_cohort == cfg["goal_cohort"] else fall + 5
     b = block(snapshot, goal_cohort, scope)
     where = "" if scope is None else f" · {html.escape(scope_name or scope)}"
     if banner:
         st.markdown(_banner("Students First Framework: five-year completion",
                             f"Cerritos College · Goal: {goal:.0f}% of students complete within five years by "
-                            f"spring {gy}{where}"), unsafe_allow_html=True)
+                            f"spring {cfg.get('goal_year')}{where}"), unsafe_allow_html=True)
     if not b:
         st.info(f"No {goal_cohort} completion figures for {scope_name or scope} in this data.")
         return True

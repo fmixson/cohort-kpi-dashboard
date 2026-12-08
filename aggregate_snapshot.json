@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T13:12:07",
-  "data_as_of": "2026-11-30",
+  "generated_at": "2026-12-08T07:26:31",
+  "data_as_of": "2026-12-04",
   "source": "student_data_tool (de-identified student-level extract)",
   "cohorts": {
     "Fall 2024": {
       "n_students": 3634,
       "overall": {
         "english_attempted": {
-          "value": 85.9,
+          "value": 86.0,
           "target": 85.0,
-          "n": 3153,
+          "n": 3155,
           "available": true,
           "label": "Transfer-Level English Attempted",
           "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
@@ -17,15 +17,15 @@
         "math_attempted": {
           "value": 77.0,
           "target": 70.0,
-          "n": 3153,
+          "n": 3155,
           "available": true,
           "label": "Transfer-Level Math Attempted",
           "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
         },
         "english_completed": {
-          "value": 61.5,
+          "value": 61.6,
           "target": 70.0,
-          "n": 3153,
+          "n": 3155,
           "available": true,
           "label": "Transfer-Level English Completed",
           "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -33,23 +33,23 @@
         "math_completed": {
           "value": 46.2,
           "target": 55.0,
-          "n": 3153,
+          "n": 3155,
           "available": true,
           "label": "Transfer-Level Math Completed",
           "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
         },
         "cte_units_attempted": {
-          "value": 19.3,
+          "value": 19.4,
           "target": 20.0,
-          "n": 441,
+          "n": 439,
           "available": true,
           "label": "CTE Units Attempted",
           "note": "9+ CTE units, CTE Certificate students, AY2*"
         },
         "cte_units_completed": {
-          "value": 15.4,
+          "value": 15.5,
           "target": 20.0,
-          "n": 441,
+          "n": 439,
           "available": true,
           "label": "CTE Units Completed",
           "note": "9+ CTE units, CTE Certificate students, AY2*"
@@ -63,7 +63,7 @@
           "note": "Degree or certificate, as of this data pull"
         },
         "units_60_plus": {
-          "value": 15.1,
+          "value": 15.3,
           "target": null,
           "n": 3634,
           "available": true,
@@ -92,7 +92,7 @@
           "units_attempted": {
             "value": 75.0,
             "target": null,
-            "n": 3153,
+            "n": 3155,
             "available": true,
             "label": "Units-Attempted Milestone",
             "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
@@ -100,7 +100,7 @@
           "units_completed": {
             "value": 48.0,
             "target": 80.0,
-            "n": 3153,
+            "n": 3155,
             "available": true,
             "label": "Units-Completed Milestone",
             "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
@@ -126,7 +126,7 @@
           "units_attempted": {
             "value": 62.9,
             "target": null,
-            "n": 3153,
+            "n": 3155,
             "available": true,
             "label": "Units-Attempted Milestone",
             "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
@@ -134,7 +134,7 @@
           "units_completed": {
             "value": 44.2,
             "target": 80.0,
-            "n": 3153,
+            "n": 3155,
             "available": true,
             "label": "Units-Completed Milestone",
             "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
@@ -166,23 +166,23 @@
             "note": "By end of this year"
           },
           "units_attempted": {
-            "value": 53.4,
+            "value": 53.6,
             "target": null,
-            "n": 3153,
+            "n": 3155,
             "available": true,
             "label": "Units-Attempted Milestone",
             "note": "45+ units attempted by end of Year 3 (includes summer before the start of the fall semester)"
           },
           "units_completed": {
-            "value": 31.7,
+            "value": 31.8,
             "target": 80.0,
-            "n": 3153,
+            "n": 3155,
             "available": true,
             "label": "Units-Completed Milestone",
             "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
           },
           "persistence_f3": {
-            "value": 44.7,
+            "value": 44.8,
             "target": null,
             "n": 3633,
             "available": true,
@@ -196,21 +196,21 @@
           {
             "LCP_current": "AHC",
             "N": 374,
-            "Transfer-Level English Completed": 64.3,
-            "Transfer-Level Math Completed": 41.7,
+            "Transfer-Level English Completed": 64.4,
+            "Transfer-Level Math Completed": 41.6,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "ATST",
-            "N": 515,
-            "Transfer-Level English Completed": 50.8,
+            "N": 514,
+            "Transfer-Level English Completed": 50.5,
             "Transfer-Level Math Completed": 32.8,
             "CTE Units Completed": 19.2
           },
           {
             "LCP_current": "BAL",
-            "N": 762,
-            "Transfer-Level English Completed": 53.0,
+            "N": 760,
+            "Transfer-Level English Completed": 53.1,
             "Transfer-Level Math Completed": 40.7,
             "CTE Units Completed": 12.3
           },
@@ -230,23 +230,23 @@
           },
           {
             "LCP_current": "HSW",
-            "N": 638,
-            "Transfer-Level English Completed": 61.4,
-            "Transfer-Level Math Completed": 45.0,
+            "N": 640,
+            "Transfer-Level English Completed": 61.5,
+            "Transfer-Level Math Completed": 44.8,
             "CTE Units Completed": 15.0
           },
           {
             "LCP_current": "SBS",
-            "N": 558,
-            "Transfer-Level English Completed": 68.6,
+            "N": 561,
+            "Transfer-Level English Completed": 68.8,
             "Transfer-Level Math Completed": 54.8,
             "CTE Units Completed": 100.0
           },
           {
             "LCP_current": "SEM",
-            "N": 558,
-            "Transfer-Level English Completed": 70.6,
-            "Transfer-Level Math Completed": 61.3,
+            "N": 556,
+            "Transfer-Level English Completed": 70.9,
+            "Transfer-Level Math Completed": 61.4,
             "CTE Units Completed": 14.3
           },
           {
@@ -260,10 +260,10 @@
         "Major Classification": [
           {
             "major_classification_current": "CTE Certificate",
-            "N": 441,
+            "N": 439,
             "Transfer-Level English Completed": null,
             "Transfer-Level Math Completed": null,
-            "CTE Units Completed": 15.4
+            "CTE Units Completed": 15.5
           },
           {
             "major_classification_current": "Non-CTE Certificate",
@@ -274,8 +274,8 @@
           },
           {
             "major_classification_current": "Transfer/Degree-Seeking",
-            "N": 3153,
-            "Transfer-Level English Completed": 61.5,
+            "N": 3155,
+            "Transfer-Level English Completed": 61.6,
             "Transfer-Level Math Completed": 46.2,
             "CTE Units Completed": null
           },
@@ -304,9 +304,9 @@
           },
           {
             "Ethnicity": "Asian",
-            "N": 218,
-            "Transfer-Level English Completed": 83.3,
-            "Transfer-Level Math Completed": 77.9,
+            "N": 219,
+            "Transfer-Level English Completed": 83.4,
+            "Transfer-Level Math Completed": 78.0,
             "CTE Units Completed": 0.0
           },
           {
@@ -319,9 +319,9 @@
           {
             "Ethnicity": "Hispanic/Latino",
             "N": 2750,
-            "Transfer-Level English Completed": 63.0,
+            "Transfer-Level English Completed": 63.1,
             "Transfer-Level Math Completed": 46.3,
-            "CTE Units Completed": 17.7
+            "CTE Units Completed": 17.8
           },
           {
             "Ethnicity": "Native Hawaiian or Other Pacific Islander",
@@ -339,9 +339,9 @@
           },
           {
             "Ethnicity": "Two or More Races",
-            "N": 70,
-            "Transfer-Level English Completed": 57.6,
-            "Transfer-Level Math Completed": 43.9,
+            "N": 69,
+            "Transfer-Level English Completed": 56.9,
+            "Transfer-Level Math Completed": 43.1,
             "CTE Units Completed": 0.0
           },
           {
@@ -363,16 +363,16 @@
           {
             "Gender": "Female",
             "N": 1762,
-            "Transfer-Level English Completed": 64.9,
+            "Transfer-Level English Completed": 65.0,
             "Transfer-Level Math Completed": 48.5,
             "CTE Units Completed": 16.0
           },
           {
             "Gender": "Male",
             "N": 1793,
-            "Transfer-Level English Completed": 57.8,
-            "Transfer-Level Math Completed": 44.3,
-            "CTE Units Completed": 15.2
+            "Transfer-Level English Completed": 58.0,
+            "Transfer-Level Math Completed": 44.2,
+            "CTE Units Completed": 15.3
           },
           {
             "Gender": "Unknown",
@@ -389,33 +389,33 @@
             "n_students": 374,
             "overall": {
               "english_attempted": {
-                "value": 87.4,
+                "value": 87.5,
                 "target": 85.0,
-                "n": 350,
+                "n": 351,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 74.3,
+                "value": 74.6,
                 "target": 70.0,
-                "n": 350,
+                "n": 351,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 64.3,
+                "value": 64.4,
                 "target": 70.0,
-                "n": 350,
+                "n": 351,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_completed": {
-                "value": 41.7,
+                "value": 41.6,
                 "target": 55.0,
-                "n": 350,
+                "n": 351,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -423,7 +423,7 @@
               "cte_units_attempted": {
                 "value": 0.0,
                 "target": 20.0,
-                "n": 17,
+                "n": 16,
                 "available": true,
                 "label": "CTE Units Attempted",
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
@@ -431,7 +431,7 @@
               "cte_units_completed": {
                 "value": 0.0,
                 "target": 20.0,
-                "n": 17,
+                "n": 16,
                 "available": true,
                 "label": "CTE Units Completed",
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
@@ -445,7 +445,7 @@
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 17.6,
+                "value": 18.2,
                 "target": null,
                 "n": 374,
                 "available": true,
@@ -472,17 +472,17 @@
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 75.7,
+                  "value": 75.8,
                   "target": null,
-                  "n": 350,
+                  "n": 351,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 44.9,
+                  "value": 45.0,
                   "target": 80.0,
-                  "n": 350,
+                  "n": 351,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
@@ -506,17 +506,17 @@
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 66.0,
+                  "value": 66.1,
                   "target": null,
-                  "n": 350,
+                  "n": 351,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 44.9,
+                  "value": 45.0,
                   "target": 80.0,
-                  "n": 350,
+                  "n": 351,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
@@ -548,17 +548,17 @@
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 56.9,
+                  "value": 57.0,
                   "target": null,
-                  "n": 350,
+                  "n": 351,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "45+ units attempted by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 29.4,
+                  "value": 29.9,
                   "target": 80.0,
-                  "n": 350,
+                  "n": 351,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
@@ -575,18 +575,20 @@
             },
             "completion": {
               "n": 374,
-              "completed": 77,
+              "completed": 79,
               "degree": 33,
               "certificate": 10,
               "ge_certificate": 7,
-              "units_60": 27,
+              "units_60": 29,
               "active_this_year": 195,
-              "units_45": 109,
+              "units_45": 111,
+              "active_no_award": 173,
+              "units_45_active_no_award": 60,
               "certificate_any": 17
             }
           },
           "ATST": {
-            "n_students": 515,
+            "n_students": 514,
             "overall": {
               "english_attempted": {
                 "value": 84.3,
@@ -605,7 +607,7 @@
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 50.8,
+                "value": 50.5,
                 "target": 70.0,
                 "n": 299,
                 "available": true,
@@ -621,9 +623,9 @@
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": 20.6,
+                "value": 20.7,
                 "target": 20.0,
-                "n": 214,
+                "n": 213,
                 "available": true,
                 "label": "CTE Units Attempted",
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
@@ -631,15 +633,15 @@
               "cte_units_completed": {
                 "value": 19.2,
                 "target": 20.0,
-                "n": 214,
+                "n": 213,
                 "available": true,
                 "label": "CTE Units Completed",
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
-                "value": 15.5,
+                "value": 15.6,
                 "target": null,
-                "n": 515,
+                "n": 514,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -647,15 +649,15 @@
               "units_60_plus": {
                 "value": 6.2,
                 "target": null,
-                "n": 515,
+                "n": 514,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
               },
               "graduated": {
-                "value": 15.5,
+                "value": 15.6,
                 "target": null,
-                "n": 515,
+                "n": 514,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -664,9 +666,9 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 71.5,
+                  "value": 71.4,
                   "target": 80.0,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -680,7 +682,7 @@
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 38.8,
+                  "value": 38.5,
                   "target": 80.0,
                   "n": 299,
                   "available": true,
@@ -688,9 +690,9 @@
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 73.8,
+                  "value": 73.7,
                   "target": null,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -700,7 +702,7 @@
                 "csep_dpp": {
                   "value": 72.6,
                   "target": 80.0,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -714,7 +716,7 @@
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 34.8,
+                  "value": 34.4,
                   "target": 80.0,
                   "n": 299,
                   "available": true,
@@ -722,17 +724,17 @@
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 57.9,
+                  "value": 57.8,
                   "target": null,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 50.9,
+                  "value": 50.8,
                   "target": null,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -742,13 +744,13 @@
                 "csep_dpp": {
                   "value": 73.0,
                   "target": 80.0,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 40.5,
+                  "value": 40.8,
                   "target": null,
                   "n": 299,
                   "available": true,
@@ -764,9 +766,9 @@
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "persistence_f3": {
-                  "value": 45.0,
+                  "value": 45.1,
                   "target": null,
-                  "n": 515,
+                  "n": 514,
                   "available": true,
                   "label": "Persistence, Fall-to-3rd Fall (approx.)",
                   "note": "Approximated from unit-attempt growth*"
@@ -774,7 +776,7 @@
               }
             },
             "completion": {
-              "n": 515,
+              "n": 514,
               "completed": 87,
               "degree": 6,
               "certificate": 72,
@@ -782,32 +784,34 @@
               "units_60": 8,
               "active_this_year": 232,
               "units_45": 86,
+              "active_no_award": 175,
+              "units_45_active_no_award": 27,
               "certificate_any": 73
             }
           },
           "BAL": {
-            "n_students": 762,
+            "n_students": 760,
             "overall": {
               "english_attempted": {
-                "value": 74.0,
+                "value": 73.9,
                 "target": 85.0,
-                "n": 607,
+                "n": 605,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 66.7,
+                "value": 66.6,
                 "target": 70.0,
-                "n": 607,
+                "n": 605,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 53.0,
+                "value": 53.1,
                 "target": 70.0,
-                "n": 607,
+                "n": 605,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -815,7 +819,7 @@
               "math_completed": {
                 "value": 40.7,
                 "target": 55.0,
-                "n": 607,
+                "n": 605,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -837,25 +841,25 @@
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
-                "value": 21.5,
+                "value": 21.6,
                 "target": null,
-                "n": 762,
+                "n": 760,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 13.4,
+                "value": 13.6,
                 "target": null,
-                "n": 762,
+                "n": 760,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
               },
               "graduated": {
-                "value": 21.5,
+                "value": 21.6,
                 "target": null,
-                "n": 762,
+                "n": 760,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -866,15 +870,15 @@
                 "csep_dpp": {
                   "value": 75.7,
                   "target": 80.0,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 67.2,
+                  "value": 67.1,
                   "target": null,
-                  "n": 607,
+                  "n": 605,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
@@ -882,15 +886,15 @@
                 "units_completed": {
                   "value": 45.6,
                   "target": 80.0,
-                  "n": 607,
+                  "n": 605,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 73.5,
+                  "value": 73.4,
                   "target": null,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -898,17 +902,17 @@
               },
               "2": {
                 "csep_dpp": {
-                  "value": 77.7,
+                  "value": 77.6,
                   "target": 80.0,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 55.4,
+                  "value": 55.2,
                   "target": null,
-                  "n": 607,
+                  "n": 605,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
@@ -916,23 +920,23 @@
                 "units_completed": {
                   "value": 39.7,
                   "target": 80.0,
-                  "n": 607,
+                  "n": 605,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 60.0,
+                  "value": 59.9,
                   "target": null,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 51.7,
+                  "value": 51.6,
                   "target": null,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -940,9 +944,9 @@
               },
               "3": {
                 "csep_dpp": {
-                  "value": 78.5,
+                  "value": 78.4,
                   "target": 80.0,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -950,7 +954,7 @@
                 "units_attempted": {
                   "value": 47.8,
                   "target": null,
-                  "n": 607,
+                  "n": 605,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "45+ units attempted by end of Year 3 (includes summer before the start of the fall semester)"
@@ -958,15 +962,15 @@
                 "units_completed": {
                   "value": 30.6,
                   "target": 80.0,
-                  "n": 607,
+                  "n": 605,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "persistence_f3": {
-                  "value": 36.6,
+                  "value": 36.4,
                   "target": null,
-                  "n": 762,
+                  "n": 760,
                   "available": true,
                   "label": "Persistence, Fall-to-3rd Fall (approx.)",
                   "note": "Approximated from unit-attempt growth*"
@@ -974,14 +978,16 @@
               }
             },
             "completion": {
-              "n": 762,
-              "completed": 203,
+              "n": 760,
+              "completed": 204,
               "degree": 55,
               "certificate": 105,
               "ge_certificate": 4,
-              "units_60": 39,
-              "active_this_year": 279,
-              "units_45": 189,
+              "units_60": 40,
+              "active_this_year": 277,
+              "units_45": 188,
+              "active_no_award": 213,
+              "units_45_active_no_award": 91,
               "certificate_any": 109
             }
           },
@@ -1182,6 +1188,8 @@
               "units_60": 0,
               "active_this_year": 14,
               "units_45": 3,
+              "active_no_award": 13,
+              "units_45_active_no_award": 0,
               "certificate_any": 6
             }
           },
@@ -1348,7 +1356,7 @@
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 58.5,
+                  "value": 59.3,
                   "target": null,
                   "n": 135,
                   "available": true,
@@ -1364,7 +1372,7 @@
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "persistence_f3": {
-                  "value": 47.9,
+                  "value": 48.6,
                   "target": null,
                   "n": 142,
                   "available": true,
@@ -1380,42 +1388,44 @@
               "certificate": 16,
               "ge_certificate": 1,
               "units_60": 3,
-              "active_this_year": 68,
+              "active_this_year": 69,
               "units_45": 43,
+              "active_no_award": 46,
+              "units_45_active_no_award": 12,
               "certificate_any": 17
             }
           },
           "HSW": {
-            "n_students": 638,
+            "n_students": 640,
             "overall": {
               "english_attempted": {
-                "value": 89.6,
+                "value": 89.7,
                 "target": 85.0,
-                "n": 598,
+                "n": 600,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 79.3,
+                "value": 79.2,
                 "target": 70.0,
-                "n": 598,
+                "n": 600,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 61.4,
+                "value": 61.5,
                 "target": 70.0,
-                "n": 598,
+                "n": 600,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_completed": {
-                "value": 45.0,
+                "value": 44.8,
                 "target": 55.0,
-                "n": 598,
+                "n": 600,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -1439,15 +1449,15 @@
               "any_award": {
                 "value": 14.7,
                 "target": null,
-                "n": 638,
+                "n": 640,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 13.6,
+                "value": 13.8,
                 "target": null,
-                "n": 638,
+                "n": 640,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -1455,7 +1465,7 @@
               "graduated": {
                 "value": 14.7,
                 "target": null,
-                "n": 638,
+                "n": 640,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -1464,33 +1474,33 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 87.9,
+                  "value": 87.8,
                   "target": 80.0,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 75.9,
+                  "value": 75.8,
                   "target": null,
-                  "n": 598,
+                  "n": 600,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 47.5,
+                  "value": 47.3,
                   "target": 80.0,
-                  "n": 598,
+                  "n": 600,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 80.6,
+                  "value": 80.5,
                   "target": null,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -1498,9 +1508,9 @@
               },
               "2": {
                 "csep_dpp": {
-                  "value": 89.0,
+                  "value": 88.9,
                   "target": 80.0,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -1508,31 +1518,31 @@
                 "units_attempted": {
                   "value": 60.0,
                   "target": null,
-                  "n": 598,
+                  "n": 600,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 43.1,
+                  "value": 43.0,
                   "target": 80.0,
-                  "n": 598,
+                  "n": 600,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 61.6,
+                  "value": 61.7,
                   "target": null,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 54.9,
+                  "value": 54.7,
                   "target": null,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -1540,33 +1550,33 @@
               },
               "3": {
                 "csep_dpp": {
-                  "value": 89.5,
+                  "value": 89.4,
                   "target": 80.0,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 48.8,
+                  "value": 48.7,
                   "target": null,
-                  "n": 598,
+                  "n": 600,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "45+ units attempted by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 28.6,
+                  "value": 28.5,
                   "target": 80.0,
-                  "n": 598,
+                  "n": 600,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "persistence_f3": {
-                  "value": 40.4,
+                  "value": 40.6,
                   "target": null,
-                  "n": 638,
+                  "n": 640,
                   "available": true,
                   "label": "Persistence, Fall-to-3rd Fall (approx.)",
                   "note": "Approximated from unit-attempt growth*"
@@ -1574,40 +1584,42 @@
               }
             },
             "completion": {
-              "n": 638,
-              "completed": 115,
+              "n": 640,
+              "completed": 116,
               "degree": 67,
               "certificate": 23,
               "ge_certificate": 4,
-              "units_60": 21,
-              "active_this_year": 258,
+              "units_60": 22,
+              "active_this_year": 260,
               "units_45": 173,
+              "active_no_award": 214,
+              "units_45_active_no_award": 80,
               "certificate_any": 27
             }
           },
           "SBS": {
-            "n_students": 558,
+            "n_students": 561,
             "overall": {
               "english_attempted": {
                 "value": 91.4,
                 "target": 85.0,
-                "n": 557,
+                "n": 560,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 84.2,
+                "value": 84.3,
                 "target": 70.0,
-                "n": 557,
+                "n": 560,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 68.6,
+                "value": 68.8,
                 "target": 70.0,
-                "n": 557,
+                "n": 560,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -1615,7 +1627,7 @@
               "math_completed": {
                 "value": 54.8,
                 "target": 55.0,
-                "n": 557,
+                "n": 560,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -1637,25 +1649,25 @@
                 "note": "9+ CTE units, CTE Certificate students, AY2*"
               },
               "any_award": {
-                "value": 20.4,
+                "value": 20.3,
                 "target": null,
-                "n": 558,
+                "n": 561,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 21.9,
+                "value": 22.5,
                 "target": null,
-                "n": 558,
+                "n": 561,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
               },
               "graduated": {
-                "value": 20.4,
+                "value": 20.3,
                 "target": null,
-                "n": 558,
+                "n": 561,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -1664,33 +1676,33 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 95.3,
+                  "value": 95.4,
                   "target": 80.0,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 82.6,
+                  "value": 82.7,
                   "target": null,
-                  "n": 557,
+                  "n": 560,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 55.1,
+                  "value": 55.4,
                   "target": 80.0,
-                  "n": 557,
+                  "n": 560,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 85.5,
+                  "value": 85.6,
                   "target": null,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -1700,39 +1712,39 @@
                 "csep_dpp": {
                   "value": 96.8,
                   "target": 80.0,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 74.5,
+                  "value": 74.6,
                   "target": null,
-                  "n": 557,
+                  "n": 560,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 54.4,
+                  "value": 54.6,
                   "target": 80.0,
-                  "n": 557,
+                  "n": 560,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 75.4,
+                  "value": 75.6,
                   "target": null,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 68.3,
+                  "value": 68.4,
                   "target": null,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -1742,31 +1754,31 @@
                 "csep_dpp": {
                   "value": 97.0,
                   "target": 80.0,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 65.4,
+                  "value": 65.5,
                   "target": null,
-                  "n": 557,
+                  "n": 560,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "45+ units attempted by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 39.0,
+                  "value": 39.6,
                   "target": 80.0,
-                  "n": 557,
+                  "n": 560,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "persistence_f3": {
-                  "value": 50.2,
+                  "value": 50.6,
                   "target": null,
-                  "n": 558,
+                  "n": 561,
                   "available": true,
                   "label": "Persistence, Fall-to-3rd Fall (approx.)",
                   "note": "Approximated from unit-attempt growth*"
@@ -1774,48 +1786,50 @@
               }
             },
             "completion": {
-              "n": 558,
-              "completed": 146,
+              "n": 561,
+              "completed": 150,
               "degree": 104,
               "certificate": 3,
               "ge_certificate": 6,
-              "units_60": 33,
-              "active_this_year": 280,
-              "units_45": 217,
+              "units_60": 37,
+              "active_this_year": 284,
+              "units_45": 222,
+              "active_no_award": 241,
+              "units_45_active_no_award": 97,
               "certificate_any": 9
             }
           },
           "SEM": {
-            "n_students": 558,
+            "n_students": 556,
             "overall": {
               "english_attempted": {
                 "value": 90.9,
                 "target": 85.0,
-                "n": 551,
+                "n": 549,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 87.3,
+                "value": 87.4,
                 "target": 70.0,
-                "n": 551,
+                "n": 549,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 70.6,
+                "value": 70.9,
                 "target": 70.0,
-                "n": 551,
+                "n": 549,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_completed": {
-                "value": 61.3,
+                "value": 61.4,
                 "target": 55.0,
-                "n": 551,
+                "n": 549,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -1839,15 +1853,15 @@
               "any_award": {
                 "value": 10.4,
                 "target": null,
-                "n": 558,
+                "n": 556,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 20.1,
+                "value": 20.0,
                 "target": null,
-                "n": 558,
+                "n": 556,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -1855,7 +1869,7 @@
               "graduated": {
                 "value": 10.4,
                 "target": null,
-                "n": 558,
+                "n": 556,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -1864,33 +1878,33 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 96.4,
+                  "value": 96.6,
                   "target": 80.0,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 80.8,
+                  "value": 80.9,
                   "target": null,
-                  "n": 551,
+                  "n": 549,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 55.5,
+                  "value": 55.6,
                   "target": 80.0,
-                  "n": 551,
+                  "n": 549,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 83.2,
+                  "value": 83.3,
                   "target": null,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -1898,9 +1912,9 @@
               },
               "2": {
                 "csep_dpp": {
-                  "value": 97.5,
+                  "value": 97.7,
                   "target": 80.0,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -1908,7 +1922,7 @@
                 "units_attempted": {
                   "value": 70.1,
                   "target": null,
-                  "n": 551,
+                  "n": 549,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
@@ -1916,23 +1930,23 @@
                 "units_completed": {
                   "value": 49.4,
                   "target": 80.0,
-                  "n": 551,
+                  "n": 549,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 71.3,
+                  "value": 71.2,
                   "target": null,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 65.1,
+                  "value": 65.3,
                   "target": null,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -1940,25 +1954,25 @@
               },
               "3": {
                 "csep_dpp": {
-                  "value": 97.5,
+                  "value": 97.7,
                   "target": 80.0,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 60.8,
+                  "value": 61.0,
                   "target": null,
-                  "n": 551,
+                  "n": 549,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "45+ units attempted by end of Year 3 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 36.5,
+                  "value": 36.4,
                   "target": 80.0,
-                  "n": 551,
+                  "n": 549,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "45+ units completed by end of Year 3 (includes summer before the start of the fall semester)"
@@ -1966,7 +1980,7 @@
                 "persistence_f3": {
                   "value": 53.6,
                   "target": null,
-                  "n": 558,
+                  "n": 556,
                   "available": true,
                   "label": "Persistence, Fall-to-3rd Fall (approx.)",
                   "note": "Approximated from unit-attempt growth*"
@@ -1974,14 +1988,16 @@
               }
             },
             "completion": {
-              "n": 558,
-              "completed": 125,
+              "n": 556,
+              "completed": 124,
               "degree": 38,
               "certificate": 6,
               "ge_certificate": 14,
-              "units_60": 67,
-              "active_this_year": 299,
-              "units_45": 202,
+              "units_60": 66,
+              "active_this_year": 298,
+              "units_45": 201,
+              "active_no_award": 265,
+              "units_45_active_no_award": 130,
               "certificate_any": 20
             }
           },
@@ -2182,6 +2198,8 @@
               "units_60": 0,
               "active_this_year": 0,
               "units_45": 0,
+              "active_no_award": 0,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           }
@@ -2189,13 +2207,15 @@
       },
       "completion": {
         "n": 3634,
-        "completed": 803,
+        "completed": 810,
         "degree": 327,
         "certificate": 241,
         "ge_certificate": 37,
-        "units_60": 198,
-        "active_this_year": 1625,
-        "units_45": 1022,
+        "units_60": 205,
+        "active_this_year": 1629,
+        "units_45": 1027,
+        "active_no_award": 1340,
+        "units_45_active_no_award": 497,
         "certificate_any": 278
       }
     },
@@ -2203,25 +2223,25 @@
       "n_students": 3824,
       "overall": {
         "english_attempted": {
-          "value": 87.3,
+          "value": 87.4,
           "target": 85.0,
-          "n": 3330,
+          "n": 3329,
           "available": true,
           "label": "Transfer-Level English Attempted",
           "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
         },
         "math_attempted": {
-          "value": 74.9,
+          "value": 75.0,
           "target": 70.0,
-          "n": 3330,
+          "n": 3329,
           "available": true,
           "label": "Transfer-Level Math Attempted",
           "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
         },
         "english_completed": {
-          "value": 58.5,
+          "value": 58.8,
           "target": 70.0,
-          "n": 3330,
+          "n": 3329,
           "available": true,
           "label": "Transfer-Level English Completed",
           "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -2229,7 +2249,7 @@
         "math_completed": {
           "value": 38.3,
           "target": 55.0,
-          "n": 3330,
+          "n": 3329,
           "available": true,
           "label": "Transfer-Level Math Completed",
           "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -2237,7 +2257,7 @@
         "cte_units_attempted": {
           "value": 27.2,
           "target": 20.0,
-          "n": 481,
+          "n": 482,
           "available": true,
           "label": "CTE Units Attempted",
           "note": "9+ CTE units, CTE Certificate students, AY2"
@@ -2245,7 +2265,7 @@
         "cte_units_completed": {
           "value": 13.1,
           "target": 20.0,
-          "n": 481,
+          "n": 482,
           "available": true,
           "label": "CTE Units Completed",
           "note": "9+ CTE units, CTE Certificate students, AY2"
@@ -2259,7 +2279,7 @@
           "note": "Degree or certificate, as of this data pull"
         },
         "units_60_plus": {
-          "value": 0.5,
+          "value": 0.6,
           "target": null,
           "n": 3824,
           "available": true,
@@ -2288,7 +2308,7 @@
           "units_attempted": {
             "value": 78.2,
             "target": null,
-            "n": 3330,
+            "n": 3329,
             "available": true,
             "label": "Units-Attempted Milestone",
             "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
@@ -2296,7 +2316,7 @@
           "units_completed": {
             "value": 48.6,
             "target": 80.0,
-            "n": 3330,
+            "n": 3329,
             "available": true,
             "label": "Units-Completed Milestone",
             "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
@@ -2320,17 +2340,17 @@
             "note": "By end of this year"
           },
           "units_attempted": {
-            "value": 59.9,
+            "value": 60.1,
             "target": null,
-            "n": 3330,
+            "n": 3329,
             "available": true,
             "label": "Units-Attempted Milestone",
             "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
           },
           "units_completed": {
-            "value": 24.7,
+            "value": 25.0,
             "target": 80.0,
-            "n": 3330,
+            "n": 3329,
             "available": true,
             "label": "Units-Completed Milestone",
             "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
@@ -2344,7 +2364,7 @@
             "note": "Year 1 to Year 2"
           },
           "persistence_s2": {
-            "value": 37.5,
+            "value": 39.1,
             "target": null,
             "n": 3824,
             "available": true,
@@ -2357,9 +2377,9 @@
         "LCP / Division": [
           {
             "LCP_current": "AHC",
-            "N": 329,
-            "Transfer-Level English Completed": 60.7,
-            "Transfer-Level Math Completed": 39.0,
+            "N": 330,
+            "Transfer-Level English Completed": 61.4,
+            "Transfer-Level Math Completed": 39.5,
             "CTE Units Completed": 20.0
           },
           {
@@ -2372,9 +2392,9 @@
           {
             "LCP_current": "BAL",
             "N": 805,
-            "Transfer-Level English Completed": 54.1,
-            "Transfer-Level Math Completed": 35.5,
-            "CTE Units Completed": 21.5
+            "Transfer-Level English Completed": 54.3,
+            "Transfer-Level Math Completed": 35.4,
+            "CTE Units Completed": 21.4
           },
           {
             "LCP_current": "ED",
@@ -2392,30 +2412,30 @@
           },
           {
             "LCP_current": "HSW",
-            "N": 744,
-            "Transfer-Level English Completed": 58.3,
+            "N": 743,
+            "Transfer-Level English Completed": 59.0,
             "Transfer-Level Math Completed": 38.0,
             "CTE Units Completed": 12.2
           },
           {
             "LCP_current": "SBS",
-            "N": 554,
-            "Transfer-Level English Completed": 65.2,
+            "N": 558,
+            "Transfer-Level English Completed": 65.5,
             "Transfer-Level Math Completed": 44.6,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "SEM",
-            "N": 602,
-            "Transfer-Level English Completed": 65.2,
-            "Transfer-Level Math Completed": 48.6,
+            "N": 598,
+            "Transfer-Level English Completed": 65.0,
+            "Transfer-Level Math Completed": 48.4,
             "CTE Units Completed": 0.0
           }
         ],
         "Major Classification": [
           {
             "major_classification_current": "CTE Certificate",
-            "N": 481,
+            "N": 482,
             "Transfer-Level English Completed": null,
             "Transfer-Level Math Completed": null,
             "CTE Units Completed": 13.1
@@ -2429,8 +2449,8 @@
           },
           {
             "major_classification_current": "Transfer/Degree-Seeking",
-            "N": 3330,
-            "Transfer-Level English Completed": 58.5,
+            "N": 3329,
+            "Transfer-Level English Completed": 58.8,
             "Transfer-Level Math Completed": 38.3,
             "CTE Units Completed": null
           },
@@ -2460,16 +2480,16 @@
           {
             "Ethnicity": "Black or African American",
             "N": 269,
-            "Transfer-Level English Completed": 37.1,
+            "Transfer-Level English Completed": 37.6,
             "Transfer-Level Math Completed": 22.0,
             "CTE Units Completed": 8.7
           },
           {
             "Ethnicity": "Hispanic/Latino",
             "N": 2908,
-            "Transfer-Level English Completed": 59.6,
+            "Transfer-Level English Completed": 59.9,
             "Transfer-Level Math Completed": 37.4,
-            "CTE Units Completed": 13.8
+            "CTE Units Completed": 13.7
           },
           {
             "Ethnicity": "Native Hawaiian or Other Pacific Islander",
@@ -2511,16 +2531,16 @@
           {
             "Gender": "Female",
             "N": 1895,
-            "Transfer-Level English Completed": 61.2,
+            "Transfer-Level English Completed": 61.5,
             "Transfer-Level Math Completed": 38.9,
             "CTE Units Completed": 18.4
           },
           {
             "Gender": "Male",
             "N": 1868,
-            "Transfer-Level English Completed": 55.3,
+            "Transfer-Level English Completed": 55.5,
             "Transfer-Level Math Completed": 37.5,
-            "CTE Units Completed": 10.0
+            "CTE Units Completed": 9.9
           },
           {
             "Gender": "Unknown",
@@ -2534,36 +2554,36 @@
       "segments": {
         "LCP": {
           "AHC": {
-            "n_students": 329,
+            "n_students": 330,
             "overall": {
               "english_attempted": {
                 "value": 91.0,
                 "target": 85.0,
-                "n": 323,
+                "n": 324,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 74.3,
+                "value": 74.4,
                 "target": 70.0,
-                "n": 323,
+                "n": 324,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 60.7,
+                "value": 61.4,
                 "target": 70.0,
-                "n": 323,
+                "n": 324,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_completed": {
-                "value": 39.0,
+                "value": 39.5,
                 "target": 55.0,
-                "n": 323,
+                "n": 324,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -2587,7 +2607,7 @@
               "any_award": {
                 "value": 0.6,
                 "target": null,
-                "n": 329,
+                "n": 330,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -2595,7 +2615,7 @@
               "units_60_plus": {
                 "value": 0.3,
                 "target": null,
-                "n": 329,
+                "n": 330,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -2603,7 +2623,7 @@
               "graduated": {
                 "value": 0.6,
                 "target": null,
-                "n": 329,
+                "n": 330,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -2614,31 +2634,31 @@
                 "csep_dpp": {
                   "value": 84.2,
                   "target": 80.0,
-                  "n": 329,
+                  "n": 330,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 77.7,
+                  "value": 78.1,
                   "target": null,
-                  "n": 323,
+                  "n": 324,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 47.1,
+                  "value": 47.5,
                   "target": 80.0,
-                  "n": 323,
+                  "n": 324,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 79.9,
+                  "value": 80.0,
                   "target": null,
-                  "n": 329,
+                  "n": 330,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -2646,41 +2666,41 @@
               },
               "2": {
                 "csep_dpp": {
-                  "value": 86.3,
+                  "value": 86.4,
                   "target": 80.0,
-                  "n": 329,
+                  "n": 330,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 60.4,
+                  "value": 60.8,
                   "target": null,
-                  "n": 323,
+                  "n": 324,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 23.8,
+                  "value": 24.7,
                   "target": 80.0,
-                  "n": 323,
+                  "n": 324,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 66.6,
+                  "value": 66.7,
                   "target": null,
-                  "n": 329,
+                  "n": 330,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 41.3,
+                  "value": 43.3,
                   "target": null,
-                  "n": 329,
+                  "n": 330,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -2688,14 +2708,16 @@
               }
             },
             "completion": {
-              "n": 329,
+              "n": 330,
               "completed": 2,
               "degree": 0,
               "certificate": 2,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 231,
-              "units_45": 15,
+              "active_this_year": 232,
+              "units_45": 17,
+              "active_no_award": 230,
+              "units_45_active_no_award": 15,
               "certificate_any": 2
             }
           },
@@ -2844,7 +2866,7 @@
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 20.6,
+                  "value": 21.8,
                   "target": null,
                   "n": 582,
                   "available": true,
@@ -2862,6 +2884,8 @@
               "units_60": 0,
               "active_this_year": 319,
               "units_45": 9,
+              "active_no_award": 294,
+              "units_45_active_no_award": 4,
               "certificate_any": 26
             }
           },
@@ -2869,49 +2893,49 @@
             "n_students": 805,
             "overall": {
               "english_attempted": {
-                "value": 83.4,
+                "value": 83.5,
                 "target": 85.0,
-                "n": 614,
+                "n": 613,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 68.9,
+                "value": 68.8,
                 "target": 70.0,
-                "n": 614,
+                "n": 613,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 54.1,
+                "value": 54.3,
                 "target": 70.0,
-                "n": 614,
+                "n": 613,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_completed": {
-                "value": 35.5,
+                "value": 35.4,
                 "target": 55.0,
-                "n": 614,
+                "n": 613,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "cte_units_attempted": {
-                "value": 43.5,
+                "value": 43.2,
                 "target": 20.0,
-                "n": 191,
+                "n": 192,
                 "available": true,
                 "label": "CTE Units Attempted",
                 "note": "9+ CTE units, CTE Certificate students, AY2"
               },
               "cte_units_completed": {
-                "value": 21.5,
+                "value": 21.4,
                 "target": 20.0,
-                "n": 191,
+                "n": 192,
                 "available": true,
                 "label": "CTE Units Completed",
                 "note": "9+ CTE units, CTE Certificate students, AY2"
@@ -2925,7 +2949,7 @@
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 0.6,
+                "value": 0.7,
                 "target": null,
                 "n": 805,
                 "available": true,
@@ -2954,15 +2978,15 @@
                 "units_attempted": {
                   "value": 77.7,
                   "target": null,
-                  "n": 614,
+                  "n": 613,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 44.8,
+                  "value": 44.9,
                   "target": 80.0,
-                  "n": 614,
+                  "n": 613,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
@@ -2986,17 +3010,17 @@
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 53.7,
+                  "value": 54.3,
                   "target": null,
-                  "n": 614,
+                  "n": 613,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 22.8,
+                  "value": 23.5,
                   "target": 80.0,
-                  "n": 614,
+                  "n": 613,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
@@ -3010,7 +3034,7 @@
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 32.2,
+                  "value": 33.2,
                   "target": null,
                   "n": 805,
                   "available": true,
@@ -3021,13 +3045,15 @@
             },
             "completion": {
               "n": 805,
-              "completed": 41,
+              "completed": 42,
               "degree": 1,
               "certificate": 36,
               "ge_certificate": 1,
-              "units_60": 3,
-              "active_this_year": 481,
+              "units_60": 4,
+              "active_this_year": 484,
               "units_45": 28,
+              "active_no_award": 449,
+              "units_45_active_no_award": 21,
               "certificate_any": 37
             }
           },
@@ -3194,6 +3220,8 @@
               "units_60": 0,
               "active_this_year": 18,
               "units_45": 2,
+              "active_no_award": 15,
+              "units_45_active_no_award": 0,
               "certificate_any": 9
             }
           },
@@ -3342,7 +3370,7 @@
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 47.4,
+                  "value": 50.6,
                   "target": null,
                   "n": 156,
                   "available": true,
@@ -3360,32 +3388,34 @@
               "units_60": 0,
               "active_this_year": 124,
               "units_45": 3,
+              "active_no_award": 118,
+              "units_45_active_no_award": 2,
               "certificate_any": 6
             }
           },
           "HSW": {
-            "n_students": 744,
+            "n_students": 743,
             "overall": {
               "english_attempted": {
                 "value": 90.6,
                 "target": 85.0,
-                "n": 703,
+                "n": 702,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 74.8,
+                "value": 75.1,
                 "target": 70.0,
-                "n": 703,
+                "n": 702,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 58.3,
+                "value": 59.0,
                 "target": 70.0,
-                "n": 703,
+                "n": 702,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -3393,7 +3423,7 @@
               "math_completed": {
                 "value": 38.0,
                 "target": 55.0,
-                "n": 703,
+                "n": 702,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -3417,7 +3447,7 @@
               "any_award": {
                 "value": 0.8,
                 "target": null,
-                "n": 744,
+                "n": 743,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -3425,7 +3455,7 @@
               "units_60_plus": {
                 "value": 0.7,
                 "target": null,
-                "n": 744,
+                "n": 743,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -3433,7 +3463,7 @@
               "graduated": {
                 "value": 0.8,
                 "target": null,
-                "n": 744,
+                "n": 743,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -3444,7 +3474,7 @@
                 "csep_dpp": {
                   "value": 82.5,
                   "target": 80.0,
-                  "n": 744,
+                  "n": 743,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -3452,15 +3482,15 @@
                 "units_attempted": {
                   "value": 77.4,
                   "target": null,
-                  "n": 703,
+                  "n": 702,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 47.5,
+                  "value": 47.4,
                   "target": 80.0,
-                  "n": 703,
+                  "n": 702,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
@@ -3468,7 +3498,7 @@
                 "persistence_fs": {
                   "value": 78.6,
                   "target": null,
-                  "n": 744,
+                  "n": 743,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -3478,15 +3508,15 @@
                 "csep_dpp": {
                   "value": 84.7,
                   "target": 80.0,
-                  "n": 744,
+                  "n": 743,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 59.6,
+                  "value": 59.7,
                   "target": null,
-                  "n": 703,
+                  "n": 702,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
@@ -3494,23 +3524,23 @@
                 "units_completed": {
                   "value": 23.2,
                   "target": 80.0,
-                  "n": 703,
+                  "n": 702,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 65.1,
+                  "value": 65.0,
                   "target": null,
-                  "n": 744,
+                  "n": 743,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 36.7,
+                  "value": 38.6,
                   "target": null,
-                  "n": 744,
+                  "n": 743,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -3518,40 +3548,42 @@
               }
             },
             "completion": {
-              "n": 744,
+              "n": 743,
               "completed": 8,
               "degree": 1,
               "certificate": 3,
               "ge_certificate": 0,
               "units_60": 4,
-              "active_this_year": 514,
-              "units_45": 32,
+              "active_this_year": 513,
+              "units_45": 34,
+              "active_no_award": 507,
+              "units_45_active_no_award": 31,
               "certificate_any": 3
             }
           },
           "SBS": {
-            "n_students": 554,
+            "n_students": 558,
             "overall": {
               "english_attempted": {
-                "value": 90.0,
+                "value": 90.1,
                 "target": 85.0,
-                "n": 552,
+                "n": 556,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 80.6,
+                "value": 80.8,
                 "target": 70.0,
-                "n": 552,
+                "n": 556,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 65.2,
+                "value": 65.5,
                 "target": 70.0,
-                "n": 552,
+                "n": 556,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -3559,7 +3591,7 @@
               "math_completed": {
                 "value": 44.6,
                 "target": 55.0,
-                "n": 552,
+                "n": 556,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -3583,15 +3615,15 @@
               "any_award": {
                 "value": 1.3,
                 "target": null,
-                "n": 554,
+                "n": 558,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
               },
               "units_60_plus": {
-                "value": 0.7,
+                "value": 0.9,
                 "target": null,
-                "n": 554,
+                "n": 558,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -3599,7 +3631,7 @@
               "graduated": {
                 "value": 1.3,
                 "target": null,
-                "n": 554,
+                "n": 558,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -3610,7 +3642,7 @@
                 "csep_dpp": {
                   "value": 97.8,
                   "target": 80.0,
-                  "n": 554,
+                  "n": 558,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
@@ -3618,23 +3650,23 @@
                 "units_attempted": {
                   "value": 86.2,
                   "target": null,
-                  "n": 552,
+                  "n": 556,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 60.0,
+                  "value": 60.1,
                   "target": 80.0,
-                  "n": 552,
+                  "n": 556,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 88.3,
+                  "value": 88.4,
                   "target": null,
-                  "n": 554,
+                  "n": 558,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -3644,39 +3676,39 @@
                 "csep_dpp": {
                   "value": 98.7,
                   "target": 80.0,
-                  "n": 554,
+                  "n": 558,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 72.3,
+                  "value": 72.7,
                   "target": null,
-                  "n": 552,
+                  "n": 556,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 34.4,
+                  "value": 35.3,
                   "target": 80.0,
-                  "n": 552,
+                  "n": 556,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 75.8,
+                  "value": 76.0,
                   "target": null,
-                  "n": 554,
+                  "n": 558,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 51.8,
+                  "value": 54.3,
                   "target": null,
-                  "n": 554,
+                  "n": 558,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -3684,48 +3716,50 @@
               }
             },
             "completion": {
-              "n": 554,
-              "completed": 7,
+              "n": 558,
+              "completed": 8,
               "degree": 2,
               "certificate": 2,
               "ge_certificate": 1,
-              "units_60": 2,
-              "active_this_year": 435,
-              "units_45": 40,
+              "units_60": 3,
+              "active_this_year": 439,
+              "units_45": 48,
+              "active_no_award": 433,
+              "units_45_active_no_award": 41,
               "certificate_any": 3
             }
           },
           "SEM": {
-            "n_students": 602,
+            "n_students": 598,
             "overall": {
               "english_attempted": {
-                "value": 89.9,
+                "value": 89.8,
                 "target": 85.0,
-                "n": 601,
+                "n": 597,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 86.5,
+                "value": 86.6,
                 "target": 70.0,
-                "n": 601,
+                "n": 597,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 65.2,
+                "value": 65.0,
                 "target": 70.0,
-                "n": 601,
+                "n": 597,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_completed": {
-                "value": 48.6,
+                "value": 48.4,
                 "target": 55.0,
-                "n": 601,
+                "n": 597,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students"
@@ -3749,7 +3783,7 @@
               "any_award": {
                 "value": 0.8,
                 "target": null,
-                "n": 602,
+                "n": 598,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -3757,7 +3791,7 @@
               "units_60_plus": {
                 "value": 1.0,
                 "target": null,
-                "n": 602,
+                "n": 598,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -3765,7 +3799,7 @@
               "graduated": {
                 "value": 0.8,
                 "target": null,
-                "n": 602,
+                "n": 598,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -3776,31 +3810,31 @@
                 "csep_dpp": {
                   "value": 98.3,
                   "target": 80.0,
-                  "n": 602,
+                  "n": 598,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 82.9,
+                  "value": 82.7,
                   "target": null,
-                  "n": 601,
+                  "n": 597,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 53.9,
+                  "value": 53.6,
                   "target": 80.0,
-                  "n": 601,
+                  "n": 597,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 83.7,
+                  "value": 83.6,
                   "target": null,
-                  "n": 602,
+                  "n": 598,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -3810,39 +3844,39 @@
                 "csep_dpp": {
                   "value": 99.2,
                   "target": 80.0,
-                  "n": 602,
+                  "n": 598,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 67.2,
+                  "value": 67.0,
                   "target": null,
-                  "n": 601,
+                  "n": 597,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "30+ units attempted by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 29.5,
+                  "value": 29.3,
                   "target": 80.0,
-                  "n": 601,
+                  "n": 597,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "30+ units completed by end of Year 2 (includes summer before the start of the fall semester)"
                 },
                 "persistence_ff": {
-                  "value": 67.9,
+                  "value": 67.7,
                   "target": null,
-                  "n": 602,
+                  "n": 598,
                   "available": true,
                   "label": "Persistence, Fall-to-Fall",
                   "note": "Year 1 to Year 2"
                 },
                 "persistence_s2": {
-                  "value": 47.0,
+                  "value": 48.3,
                   "target": null,
-                  "n": 602,
+                  "n": 598,
                   "available": true,
                   "label": "Persistence, Fall-to-2nd-Spring",
                   "note": "Year 1 to Year 2"
@@ -3850,14 +3884,16 @@
               }
             },
             "completion": {
-              "n": 602,
+              "n": 598,
               "completed": 8,
               "degree": 0,
               "certificate": 2,
               "ge_certificate": 1,
               "units_60": 5,
-              "active_this_year": 435,
-              "units_45": 51,
+              "active_this_year": 431,
+              "units_45": 52,
+              "active_no_award": 426,
+              "units_45_active_no_award": 47,
               "certificate_any": 3
             }
           }
@@ -3865,47 +3901,49 @@
       },
       "completion": {
         "n": 3824,
-        "completed": 108,
+        "completed": 110,
         "degree": 5,
         "certificate": 86,
         "ge_certificate": 3,
-        "units_60": 14,
-        "active_this_year": 2557,
-        "units_45": 180,
+        "units_60": 16,
+        "active_this_year": 2560,
+        "units_45": 193,
+        "active_no_award": 2472,
+        "units_45_active_no_award": 161,
         "certificate_any": 89
       }
     },
     "Fall 2026": {
-      "n_students": 3777,
+      "n_students": 3795,
       "overall": {
         "english_attempted": {
-          "value": 81.5,
+          "value": 81.9,
           "target": 85.0,
-          "n": 3419,
+          "n": 3422,
           "available": true,
           "label": "Transfer-Level English Attempted",
           "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
         },
         "math_attempted": {
-          "value": 65.1,
+          "value": 65.6,
           "target": 70.0,
-          "n": 3419,
+          "n": 3422,
           "available": true,
           "label": "Transfer-Level Math Attempted",
           "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
         },
         "english_completed": {
-          "value": 12.7,
+          "value": 14.9,
           "target": null,
-          "n": 3419,
+          "n": 3422,
           "available": true,
           "label": "Transfer-Level English Completed",
           "note": "Ever completed -- Year 1 in progress"
         },
         "math_completed": {
-          "value": 4.0,
+          "value": 4.3,
           "target": null,
-          "n": 3419,
+          "n": 3422,
           "available": true,
           "label": "Transfer-Level Math Completed",
           "note": "Ever completed -- Year 1 in progress"
@@ -3913,15 +3951,15 @@
         "cte_units_attempted": {
           "value": 42.8,
           "target": 20.0,
-          "n": 348,
+          "n": 362,
           "available": true,
           "label": "CTE Units Attempted",
           "note": "9+ CTE units, CTE Certificate students, AY1"
         },
         "cte_units_completed": {
-          "value": 3.7,
+          "value": 3.6,
           "target": 20.0,
-          "n": 348,
+          "n": 362,
           "available": true,
           "label": "CTE Units Completed",
           "note": "9+ CTE units, CTE Certificate students, AY1"
@@ -3929,7 +3967,7 @@
         "any_award": {
           "value": 0.1,
           "target": null,
-          "n": 3777,
+          "n": 3795,
           "available": true,
           "label": "Any Award Earned (ever)",
           "note": "Degree or certificate, as of this data pull"
@@ -3937,7 +3975,7 @@
         "units_60_plus": {
           "value": 0.1,
           "target": null,
-          "n": 3777,
+          "n": 3795,
           "available": true,
           "label": "Earned 60+ Units",
           "note": "Total completed units, as of this data pull"
@@ -3945,7 +3983,7 @@
         "graduated": {
           "value": 0.1,
           "target": null,
-          "n": 3777,
+          "n": 3795,
           "available": true,
           "label": "Graduated",
           "note": "As of this data pull"
@@ -3954,33 +3992,33 @@
       "by_year": {
         "1": {
           "csep_dpp": {
-            "value": 82.1,
+            "value": 82.9,
             "target": 80.0,
-            "n": 3777,
+            "n": 3795,
             "available": true,
             "label": "CSEP/DPP Finalized",
             "note": "By end of this year"
           },
           "units_attempted": {
-            "value": 64.2,
+            "value": 65.8,
             "target": null,
-            "n": 3419,
+            "n": 3422,
             "available": true,
             "label": "Units-Attempted Milestone",
             "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
           },
           "units_completed": {
-            "value": 2.5,
+            "value": 2.6,
             "target": 80.0,
-            "n": 3419,
+            "n": 3422,
             "available": true,
             "label": "Units-Completed Milestone",
             "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
           },
           "persistence_fs": {
-            "value": 53.9,
+            "value": 56.8,
             "target": null,
-            "n": 3777,
+            "n": 3795,
             "available": true,
             "label": "Persistence, Fall-to-Spring",
             "note": "Year 1"
@@ -3991,57 +4029,57 @@
         "LCP / Division": [
           {
             "LCP_current": "AHC",
-            "N": 337,
-            "Transfer-Level English Completed": 7.8,
+            "N": 338,
+            "Transfer-Level English Completed": 10.3,
             "Transfer-Level Math Completed": 1.9,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "ATST",
-            "N": 531,
-            "Transfer-Level English Completed": 10.0,
+            "N": 542,
+            "Transfer-Level English Completed": 9.7,
             "Transfer-Level Math Completed": 0.9,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "BAL",
-            "N": 729,
-            "Transfer-Level English Completed": 9.5,
-            "Transfer-Level Math Completed": 1.3,
+            "N": 732,
+            "Transfer-Level English Completed": 12.0,
+            "Transfer-Level Math Completed": 1.8,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "ED",
-            "N": 28,
+            "N": 29,
             "Transfer-Level English Completed": 8.3,
             "Transfer-Level Math Completed": 0.0,
             "CTE Units Completed": null
           },
           {
             "LCP_current": "EHS",
-            "N": 155,
-            "Transfer-Level English Completed": 12.0,
-            "Transfer-Level Math Completed": 1.3,
+            "N": 153,
+            "Transfer-Level English Completed": 14.2,
+            "Transfer-Level Math Completed": 2.7,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "HSW",
-            "N": 857,
-            "Transfer-Level English Completed": 13.8,
-            "Transfer-Level Math Completed": 3.9,
+            "N": 858,
+            "Transfer-Level English Completed": 15.2,
+            "Transfer-Level Math Completed": 4.2,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "SBS",
-            "N": 464,
-            "Transfer-Level English Completed": 13.8,
-            "Transfer-Level Math Completed": 3.7,
+            "N": 467,
+            "Transfer-Level English Completed": 17.2,
+            "Transfer-Level Math Completed": 4.1,
             "CTE Units Completed": 0.0
           },
           {
             "LCP_current": "SEM",
             "N": 675,
-            "Transfer-Level English Completed": 17.6,
+            "Transfer-Level English Completed": 21.1,
             "Transfer-Level Math Completed": 10.2,
             "CTE Units Completed": 0.0
           },
@@ -4056,23 +4094,23 @@
         "Major Classification": [
           {
             "major_classification_current": "CTE Certificate",
-            "N": 348,
+            "N": 362,
             "Transfer-Level English Completed": null,
             "Transfer-Level Math Completed": null,
             "CTE Units Completed": 0.0
           },
           {
             "major_classification_current": "Non-CTE Certificate",
-            "N": 8,
+            "N": 9,
             "Transfer-Level English Completed": null,
             "Transfer-Level Math Completed": null,
             "CTE Units Completed": null
           },
           {
             "major_classification_current": "Transfer/Degree-Seeking",
-            "N": 3419,
-            "Transfer-Level English Completed": 12.7,
-            "Transfer-Level Math Completed": 4.0,
+            "N": 3422,
+            "Transfer-Level English Completed": 14.9,
+            "Transfer-Level Math Completed": 4.3,
             "CTE Units Completed": null
           },
           {
@@ -4093,23 +4131,23 @@
           },
           {
             "Ethnicity": "Asian",
-            "N": 226,
-            "Transfer-Level English Completed": 26.1,
-            "Transfer-Level Math Completed": 16.1,
+            "N": 228,
+            "Transfer-Level English Completed": 31.5,
+            "Transfer-Level Math Completed": 17.4,
             "CTE Units Completed": 0.0
           },
           {
             "Ethnicity": "Black or African American",
-            "N": 299,
-            "Transfer-Level English Completed": 7.4,
+            "N": 300,
+            "Transfer-Level English Completed": 8.8,
             "Transfer-Level Math Completed": 1.1,
             "CTE Units Completed": 0.0
           },
           {
             "Ethnicity": "Hispanic/Latino",
-            "N": 2897,
-            "Transfer-Level English Completed": 12.2,
-            "Transfer-Level Math Completed": 3.3,
+            "N": 2907,
+            "Transfer-Level English Completed": 14.4,
+            "Transfer-Level Math Completed": 3.6,
             "CTE Units Completed": 0.0
           },
           {
@@ -4121,7 +4159,7 @@
           },
           {
             "Ethnicity": "Race/Ethnicity Unknown",
-            "N": 36,
+            "N": 37,
             "Transfer-Level English Completed": 0.0,
             "Transfer-Level Math Completed": 0.0,
             "CTE Units Completed": 0.0
@@ -4129,20 +4167,20 @@
           {
             "Ethnicity": "Two or More Races",
             "N": 79,
-            "Transfer-Level English Completed": 15.5,
+            "Transfer-Level English Completed": 16.9,
             "Transfer-Level Math Completed": 8.5,
             "CTE Units Completed": 0.0
           },
           {
             "Ethnicity": "White",
-            "N": 196,
-            "Transfer-Level English Completed": 13.5,
-            "Transfer-Level Math Completed": 2.9,
+            "N": 197,
+            "Transfer-Level English Completed": 14.6,
+            "Transfer-Level Math Completed": 3.5,
             "CTE Units Completed": 0.0
           },
           {
             "Ethnicity": null,
-            "N": 23,
+            "N": 26,
             "Transfer-Level English Completed": 20.0,
             "Transfer-Level Math Completed": 0.0,
             "CTE Units Completed": 0.0
@@ -4151,22 +4189,22 @@
         "Gender": [
           {
             "Gender": "Female",
-            "N": 1804,
-            "Transfer-Level English Completed": 14.4,
-            "Transfer-Level Math Completed": 3.2,
+            "N": 1806,
+            "Transfer-Level English Completed": 16.6,
+            "Transfer-Level Math Completed": 3.4,
             "CTE Units Completed": 0.0
           },
           {
             "Gender": "Male",
-            "N": 1908,
-            "Transfer-Level English Completed": 11.2,
-            "Transfer-Level Math Completed": 4.8,
+            "N": 1924,
+            "Transfer-Level English Completed": 13.5,
+            "Transfer-Level Math Completed": 5.2,
             "CTE Units Completed": 0.0
           },
           {
             "Gender": "Unknown",
             "N": 65,
-            "Transfer-Level English Completed": 5.2,
+            "Transfer-Level English Completed": 6.9,
             "Transfer-Level Math Completed": 1.7,
             "CTE Units Completed": 0.0
           }
@@ -4175,28 +4213,28 @@
       "segments": {
         "LCP": {
           "AHC": {
-            "n_students": 337,
+            "n_students": 338,
             "overall": {
               "english_attempted": {
-                "value": 79.9,
+                "value": 80.0,
                 "target": 85.0,
-                "n": 319,
+                "n": 320,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 58.9,
+                "value": 59.7,
                 "target": 70.0,
-                "n": 319,
+                "n": 320,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 7.8,
+                "value": 10.3,
                 "target": null,
-                "n": 319,
+                "n": 320,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed -- Year 1 in progress"
@@ -4204,7 +4242,7 @@
               "math_completed": {
                 "value": 1.9,
                 "target": null,
-                "n": 319,
+                "n": 320,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed -- Year 1 in progress"
@@ -4228,7 +4266,7 @@
               "any_award": {
                 "value": 0.0,
                 "target": null,
-                "n": 337,
+                "n": 338,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4236,7 +4274,7 @@
               "units_60_plus": {
                 "value": 0.0,
                 "target": null,
-                "n": 337,
+                "n": 338,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4244,7 +4282,7 @@
               "graduated": {
                 "value": null,
                 "target": null,
-                "n": 337,
+                "n": 338,
                 "available": false,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4253,17 +4291,17 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 79.2,
+                  "value": 79.6,
                   "target": 80.0,
-                  "n": 337,
+                  "n": 338,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 61.4,
+                  "value": 62.5,
                   "target": null,
-                  "n": 319,
+                  "n": 320,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
@@ -4271,15 +4309,15 @@
                 "units_completed": {
                   "value": 1.6,
                   "target": 80.0,
-                  "n": 319,
+                  "n": 320,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 47.8,
+                  "value": 50.9,
                   "target": null,
-                  "n": 337,
+                  "n": 338,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -4287,40 +4325,42 @@
               }
             },
             "completion": {
-              "n": 337,
+              "n": 338,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 336,
+              "active_this_year": 337,
               "units_45": 0,
+              "active_no_award": 337,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           },
           "ATST": {
-            "n_students": 531,
+            "n_students": 542,
             "overall": {
               "english_attempted": {
-                "value": 78.0,
+                "value": 77.9,
                 "target": 85.0,
-                "n": 341,
+                "n": 340,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 47.8,
+                "value": 47.9,
                 "target": 70.0,
-                "n": 341,
+                "n": 340,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 10.0,
+                "value": 9.7,
                 "target": null,
-                "n": 341,
+                "n": 340,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed -- Year 1 in progress"
@@ -4328,23 +4368,23 @@
               "math_completed": {
                 "value": 0.9,
                 "target": null,
-                "n": 341,
+                "n": 340,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
-                "value": 28.9,
+                "value": 28.7,
                 "target": 20.0,
-                "n": 190,
+                "n": 202,
                 "available": true,
                 "label": "CTE Units Attempted",
                 "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": 2.1,
+                "value": 2.0,
                 "target": 20.0,
-                "n": 190,
+                "n": 202,
                 "available": true,
                 "label": "CTE Units Completed",
                 "note": "9+ CTE units, CTE Certificate students, AY1"
@@ -4352,7 +4392,7 @@
               "any_award": {
                 "value": 0.0,
                 "target": null,
-                "n": 531,
+                "n": 542,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4360,7 +4400,7 @@
               "units_60_plus": {
                 "value": 0.0,
                 "target": null,
-                "n": 531,
+                "n": 542,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4368,7 +4408,7 @@
               "graduated": {
                 "value": null,
                 "target": null,
-                "n": 531,
+                "n": 542,
                 "available": false,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4377,17 +4417,17 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 68.5,
+                  "value": 67.0,
                   "target": 80.0,
-                  "n": 531,
+                  "n": 542,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 45.5,
+                  "value": 46.2,
                   "target": null,
-                  "n": 341,
+                  "n": 340,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
@@ -4395,15 +4435,15 @@
                 "units_completed": {
                   "value": 0.3,
                   "target": 80.0,
-                  "n": 341,
+                  "n": 340,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 36.2,
+                  "value": 37.6,
                   "target": null,
-                  "n": 531,
+                  "n": 542,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -4411,64 +4451,66 @@
               }
             },
             "completion": {
-              "n": 531,
+              "n": 542,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 530,
+              "active_this_year": 541,
               "units_45": 0,
+              "active_no_award": 541,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           },
           "BAL": {
-            "n_students": 729,
+            "n_students": 732,
             "overall": {
               "english_attempted": {
-                "value": 75.2,
+                "value": 76.0,
                 "target": 85.0,
-                "n": 624,
+                "n": 626,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 57.1,
+                "value": 57.5,
                 "target": 70.0,
-                "n": 624,
+                "n": 626,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 9.5,
+                "value": 12.0,
                 "target": null,
-                "n": 624,
+                "n": 626,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "math_completed": {
-                "value": 1.3,
+                "value": 1.8,
                 "target": null,
-                "n": 624,
+                "n": 626,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
-                "value": 75.2,
+                "value": 75.5,
                 "target": 20.0,
-                "n": 105,
+                "n": 106,
                 "available": true,
                 "label": "CTE Units Attempted",
                 "note": "9+ CTE units, CTE Certificate students, AY1"
               },
               "cte_units_completed": {
-                "value": 8.6,
+                "value": 8.5,
                 "target": 20.0,
-                "n": 105,
+                "n": 106,
                 "available": true,
                 "label": "CTE Units Completed",
                 "note": "9+ CTE units, CTE Certificate students, AY1"
@@ -4476,7 +4518,7 @@
               "any_award": {
                 "value": 0.3,
                 "target": null,
-                "n": 729,
+                "n": 732,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4484,7 +4526,7 @@
               "units_60_plus": {
                 "value": 0.0,
                 "target": null,
-                "n": 729,
+                "n": 732,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4492,7 +4534,7 @@
               "graduated": {
                 "value": 0.3,
                 "target": null,
-                "n": 729,
+                "n": 732,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4501,33 +4543,33 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 73.7,
+                  "value": 75.7,
                   "target": 80.0,
-                  "n": 729,
+                  "n": 732,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 63.0,
+                  "value": 64.4,
                   "target": null,
-                  "n": 624,
+                  "n": 626,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 2.6,
+                  "value": 2.7,
                   "target": 80.0,
-                  "n": 624,
+                  "n": 626,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 54.9,
+                  "value": 57.7,
                   "target": null,
-                  "n": 729,
+                  "n": 732,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -4535,19 +4577,21 @@
               }
             },
             "completion": {
-              "n": 729,
+              "n": 732,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 729,
+              "active_this_year": 732,
               "units_45": 0,
+              "active_no_award": 730,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           },
           "ED": {
-            "n_students": 28,
+            "n_students": 29,
             "overall": {
               "english_attempted": {
                 "value": 70.8,
@@ -4600,7 +4644,7 @@
               "any_award": {
                 "value": 0.0,
                 "target": null,
-                "n": 28,
+                "n": 29,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4608,7 +4652,7 @@
               "units_60_plus": {
                 "value": 0.0,
                 "target": null,
-                "n": 28,
+                "n": 29,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4616,7 +4660,7 @@
               "graduated": {
                 "value": null,
                 "target": null,
-                "n": 28,
+                "n": 29,
                 "available": false,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4625,15 +4669,15 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 32.1,
+                  "value": 34.5,
                   "target": 80.0,
-                  "n": 28,
+                  "n": 29,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 20.8,
+                  "value": 25.0,
                   "target": null,
                   "n": 24,
                   "available": true,
@@ -4649,9 +4693,9 @@
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 14.3,
+                  "value": 17.2,
                   "target": null,
-                  "n": 28,
+                  "n": 29,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -4659,48 +4703,50 @@
               }
             },
             "completion": {
-              "n": 28,
+              "n": 29,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 28,
+              "active_this_year": 29,
               "units_45": 0,
+              "active_no_award": 29,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           },
           "EHS": {
-            "n_students": 155,
+            "n_students": 153,
             "overall": {
               "english_attempted": {
-                "value": 80.0,
+                "value": 83.1,
                 "target": 85.0,
-                "n": 150,
+                "n": 148,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 58.0,
+                "value": 60.8,
                 "target": 70.0,
-                "n": 150,
+                "n": 148,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 12.0,
+                "value": 14.2,
                 "target": null,
-                "n": 150,
+                "n": 148,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "math_completed": {
-                "value": 1.3,
+                "value": 2.7,
                 "target": null,
-                "n": 150,
+                "n": 148,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed -- Year 1 in progress"
@@ -4724,7 +4770,7 @@
               "any_award": {
                 "value": 0.0,
                 "target": null,
-                "n": 155,
+                "n": 153,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4732,7 +4778,7 @@
               "units_60_plus": {
                 "value": 0.0,
                 "target": null,
-                "n": 155,
+                "n": 153,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4740,7 +4786,7 @@
               "graduated": {
                 "value": null,
                 "target": null,
-                "n": 155,
+                "n": 153,
                 "available": false,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4749,17 +4795,17 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 84.5,
+                  "value": 94.1,
                   "target": 80.0,
-                  "n": 155,
+                  "n": 153,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 62.7,
+                  "value": 66.2,
                   "target": null,
-                  "n": 150,
+                  "n": 148,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
@@ -4767,15 +4813,15 @@
                 "units_completed": {
                   "value": 2.7,
                   "target": 80.0,
-                  "n": 150,
+                  "n": 148,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 59.4,
+                  "value": 64.1,
                   "target": null,
-                  "n": 155,
+                  "n": 153,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -4783,54 +4829,56 @@
               }
             },
             "completion": {
-              "n": 155,
+              "n": 153,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 155,
+              "active_this_year": 153,
               "units_45": 0,
+              "active_no_award": 153,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           },
           "HSW": {
-            "n_students": 857,
+            "n_students": 858,
             "overall": {
               "english_attempted": {
-                "value": 84.1,
+                "value": 84.2,
                 "target": 85.0,
-                "n": 829,
+                "n": 830,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 68.8,
+                "value": 69.2,
                 "target": 70.0,
-                "n": 829,
+                "n": 830,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 13.8,
+                "value": 15.2,
                 "target": null,
-                "n": 829,
+                "n": 830,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "math_completed": {
-                "value": 3.9,
+                "value": 4.2,
                 "target": null,
-                "n": 829,
+                "n": 830,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "cte_units_attempted": {
-                "value": 33.3,
+                "value": 37.0,
                 "target": 20.0,
                 "n": 27,
                 "available": true,
@@ -4848,7 +4896,7 @@
               "any_award": {
                 "value": 0.1,
                 "target": null,
-                "n": 857,
+                "n": 858,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4856,7 +4904,7 @@
               "units_60_plus": {
                 "value": 0.2,
                 "target": null,
-                "n": 857,
+                "n": 858,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4864,7 +4912,7 @@
               "graduated": {
                 "value": 0.1,
                 "target": null,
-                "n": 857,
+                "n": 858,
                 "available": true,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4875,31 +4923,31 @@
                 "csep_dpp": {
                   "value": 84.6,
                   "target": 80.0,
-                  "n": 857,
+                  "n": 858,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 67.6,
+                  "value": 70.0,
                   "target": null,
-                  "n": 829,
+                  "n": 830,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 2.7,
+                  "value": 2.8,
                   "target": 80.0,
-                  "n": 829,
+                  "n": 830,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 60.0,
+                  "value": 63.9,
                   "target": null,
-                  "n": 857,
+                  "n": 858,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -4907,48 +4955,50 @@
               }
             },
             "completion": {
-              "n": 857,
+              "n": 858,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 857,
+              "active_this_year": 858,
               "units_45": 3,
+              "active_no_award": 857,
+              "units_45_active_no_award": 2,
               "certificate_any": 0
             }
           },
           "SBS": {
-            "n_students": 464,
+            "n_students": 467,
             "overall": {
               "english_attempted": {
-                "value": 82.3,
+                "value": 82.6,
                 "target": 85.0,
-                "n": 463,
+                "n": 465,
                 "available": true,
                 "label": "Transfer-Level English Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 65.0,
+                "value": 66.0,
                 "target": 70.0,
-                "n": 463,
+                "n": 465,
                 "available": true,
                 "label": "Transfer-Level Math Attempted",
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 13.8,
+                "value": 17.2,
                 "target": null,
-                "n": 463,
+                "n": 465,
                 "available": true,
                 "label": "Transfer-Level English Completed",
                 "note": "Ever completed -- Year 1 in progress"
               },
               "math_completed": {
-                "value": 3.7,
+                "value": 4.1,
                 "target": null,
-                "n": 463,
+                "n": 465,
                 "available": true,
                 "label": "Transfer-Level Math Completed",
                 "note": "Ever completed -- Year 1 in progress"
@@ -4956,7 +5006,7 @@
               "cte_units_attempted": {
                 "value": 100.0,
                 "target": 20.0,
-                "n": 1,
+                "n": 2,
                 "available": true,
                 "label": "CTE Units Attempted",
                 "note": "9+ CTE units, CTE Certificate students, AY1"
@@ -4964,7 +5014,7 @@
               "cte_units_completed": {
                 "value": 0.0,
                 "target": 20.0,
-                "n": 1,
+                "n": 2,
                 "available": true,
                 "label": "CTE Units Completed",
                 "note": "9+ CTE units, CTE Certificate students, AY1"
@@ -4972,7 +5022,7 @@
               "any_award": {
                 "value": 0.0,
                 "target": null,
-                "n": 464,
+                "n": 467,
                 "available": true,
                 "label": "Any Award Earned (ever)",
                 "note": "Degree or certificate, as of this data pull"
@@ -4980,7 +5030,7 @@
               "units_60_plus": {
                 "value": 0.0,
                 "target": null,
-                "n": 464,
+                "n": 467,
                 "available": true,
                 "label": "Earned 60+ Units",
                 "note": "Total completed units, as of this data pull"
@@ -4988,7 +5038,7 @@
               "graduated": {
                 "value": null,
                 "target": null,
-                "n": 464,
+                "n": 467,
                 "available": false,
                 "label": "Graduated",
                 "note": "As of this data pull"
@@ -4999,31 +5049,31 @@
                 "csep_dpp": {
                   "value": 100.0,
                   "target": 80.0,
-                  "n": 464,
+                  "n": 467,
                   "available": true,
                   "label": "CSEP/DPP Finalized",
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 68.3,
+                  "value": 70.3,
                   "target": null,
-                  "n": 463,
+                  "n": 465,
                   "available": true,
                   "label": "Units-Attempted Milestone",
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 2.8,
+                  "value": 3.2,
                   "target": 80.0,
-                  "n": 463,
+                  "n": 465,
                   "available": true,
                   "label": "Units-Completed Milestone",
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 58.6,
+                  "value": 62.1,
                   "target": null,
-                  "n": 464,
+                  "n": 467,
                   "available": true,
                   "label": "Persistence, Fall-to-Spring",
                   "note": "Year 1"
@@ -5031,14 +5081,16 @@
               }
             },
             "completion": {
-              "n": 464,
+              "n": 467,
               "completed": 0,
               "degree": 0,
               "certificate": 0,
               "ge_certificate": 0,
               "units_60": 0,
-              "active_this_year": 464,
+              "active_this_year": 467,
               "units_45": 1,
+              "active_no_award": 467,
+              "units_45_active_no_award": 1,
               "certificate_any": 0
             }
           },
@@ -5046,7 +5098,7 @@
             "n_students": 675,
             "overall": {
               "english_attempted": {
-                "value": 87.1,
+                "value": 87.3,
                 "target": 85.0,
                 "n": 669,
                 "available": true,
@@ -5054,7 +5106,7 @@
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "math_attempted": {
-                "value": 82.1,
+                "value": 82.2,
                 "target": 70.0,
                 "n": 669,
                 "available": true,
@@ -5062,7 +5114,7 @@
                 "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students"
               },
               "english_completed": {
-                "value": 17.6,
+                "value": 21.1,
                 "target": null,
                 "n": 669,
                 "available": true,
@@ -5121,7 +5173,7 @@
             "by_year": {
               "1": {
                 "csep_dpp": {
-                  "value": 89.2,
+                  "value": 90.8,
                   "target": 80.0,
                   "n": 675,
                   "available": true,
@@ -5129,7 +5181,7 @@
                   "note": "By end of this year"
                 },
                 "units_attempted": {
-                  "value": 71.0,
+                  "value": 71.7,
                   "target": null,
                   "n": 669,
                   "available": true,
@@ -5137,7 +5189,7 @@
                   "note": "15+ units attempted by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "units_completed": {
-                  "value": 3.3,
+                  "value": 3.6,
                   "target": 80.0,
                   "n": 669,
                   "available": true,
@@ -5145,7 +5197,7 @@
                   "note": "15+ units completed by end of Year 1 (includes summer before the start of the fall semester)"
                 },
                 "persistence_fs": {
-                  "value": 59.3,
+                  "value": 61.5,
                   "target": null,
                   "n": 675,
                   "available": true,
@@ -5163,6 +5215,8 @@
               "units_60": 0,
               "active_this_year": 675,
               "units_45": 1,
+              "active_no_award": 674,
+              "units_45_active_no_award": 1,
               "certificate_any": 0
             }
           },
@@ -5287,20 +5341,24 @@
               "units_60": 0,
               "active_this_year": 1,
               "units_45": 0,
+              "active_no_award": 1,
+              "units_45_active_no_award": 0,
               "certificate_any": 0
             }
           }
         }
       },
       "completion": {
-        "n": 3777,
+        "n": 3795,
         "completed": 0,
         "degree": 0,
         "certificate": 0,
         "ge_certificate": 0,
         "units_60": 0,
-        "active_this_year": 3775,
+        "active_this_year": 3793,
         "units_45": 5,
+        "active_no_award": 3789,
+        "units_45_active_no_award": 4,
         "certificate_any": 0
       }
     }
@@ -5308,8 +5366,8 @@
   "lcp_assignment": {
     "rule": "Students whose current major is 'UND - returning grad' (reset after graduating) are counted under their first-year LCP (LCP_ay1); everyone else under LCP_current.",
     "applied": true,
-    "reassigned": 293,
-    "returning_grad_students": 310
+    "reassigned": 292,
+    "returning_grad_students": 309
   },
   "disclosure_control": {
     "segment_cells_suppressed": 0,
@@ -5324,7 +5382,7 @@
     "goal_pct": 50.0,
     "goal_cohort": "Fall 2024",
     "goal_year": 2029,
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-04",
     "definition": "Completed = earned a degree, a certificate or a GE pattern certification (CSU GE, IGETC or Cal-GETC), or completed 60+ degree-applicable units, as of the data date, counting only what was earned after the cohort's first term (awards or units earned earlier, e.g. through dual enrollment in high school, don't count). Every first-time student in the cohort is counted, including students who have stopped attending.",
     "units_source": {
       "units_60": "CompletedUnits_DA60_current",
